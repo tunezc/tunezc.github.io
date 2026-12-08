@@ -373,6 +373,24 @@ Author: Tune
 Name: AutoKiller
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.autokiller/js.json
 
+Package: com.tune.baiyunpro
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: rootful/baiyunpro_1.0.0_rootful_arm.deb
+Size: 6748
+MD5sum: a8068d0344b82bfdeb3bae3f4a527a4e
+SHA1: 82aa2eb78fac23c123129002306ee75e836c1fd8
+SHA256: 27af050db2136b57a74669f15b12d2435ddee649165b382c1c35299298f1edf4
+Section: Tweaks
+Description: 基于白云天气 2.82 (156) 开发的会员解锁插件：会员判定恒为已解锁，并阻断会员状态回写覆盖缓存。仅供学习与个人研究使用。
+Author: Tune
+Name: 白云天气解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/js.json
+
 Package: com.tune.chaoxinglaunchadblock
 Version: 0.0.3
 Architecture: iphoneos-arm
@@ -1391,6 +1409,24 @@ Description: 软件进入后台 90s 自动 kill，自用的，只注入了 相�
 Author: Tune
 Name: AutoKiller
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.autokiller/js.json
+
+Package: com.tune.baiyunpro
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: rootless/baiyunpro_1.0.0_rootless_arm64.deb
+Size: 6824
+MD5sum: 27e8215684f64ef689360dc3b0fda6cb
+SHA1: 258345fe8cc409df77b5d89910ec0df36d5642b6
+SHA256: 9d3f7547b22205411569e65b0196c3d0263a19cd50fbe4ec6d2c1f9fb52d8e4a
+Section: Tweaks
+Description: 基于白云天气 2.82 (156) 开发的会员解锁插件：会员判定恒为已解锁，并阻断会员状态回写覆盖缓存。仅供学习与个人研究使用。
+Author: Tune
+Name: 白云天气解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/js.json
 
 Package: com.tune.chaoxinglaunchadblock
 Version: 0.0.2
@@ -2526,6 +2562,24 @@ Description: 软件进入后台 90s 自动 kill，自用的，只注入了 相�
 Author: Tune
 Name: AutoKiller
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.autokiller/js.json
+
+Package: com.tune.baiyunpro
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: roothide/baiyunpro_1.0.0_roothide_arm64e.deb
+Size: 6748
+MD5sum: d4bd23b35dc04268b9db7a1bc4c111a6
+SHA1: b783bb9695e3257c8b3daa4a8d10a0cbed75c2ed
+SHA256: c8b7136e2cb1e442b0e1022516bba45788acc94d9cd800fc6b7470c5cd5d51f4
+Section: Tweaks
+Description: 基于白云天气 2.82 (156) 开发的会员解锁插件：会员判定恒为已解锁，并阻断会员状态回写覆盖缓存。仅供学习与个人研究使用。
+Author: Tune
+Name: 白云天气解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/js.json
 
 Package: com.tune.chaoxinglaunchadblock
 Version: 0.0.2

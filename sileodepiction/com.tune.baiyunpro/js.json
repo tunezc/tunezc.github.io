@@ -1,0 +1,66 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#0a84ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "白云天气（`com.wuxin.WhiteCloud`）会员解锁插件，基于白云天气 **2.82（build 156）** 重构实现。安装后会员状态直接呈现为已订阅，会员页不再出现购买入口，受会员限制的功能可用，且刷新、杀后台、离线冷启动都不会掉锁。\n\n解锁分三层：启动时 hook 两份本地会员判定函数，恒返回 true；hook 会员状态写入门禁，阻止 App 用远端或本地缓存回写覆盖解锁结果；同时向 App Group `group.whitecloud.wuxin` 的 `userkittydata` 写入合法会员缓存，保证首次冷启动就能命中。所有 hook 在 `%ctor` 中先于 App 逻辑安装，不依赖网络。\n\n插件通过 MobileSubstrate filter 只注入白云天气主 App，并对 bundle、版本、build 与入口字节做四层探测；App 升级到不匹配的版本时只记录日志并跳过，不会崩溃或影响宿主。不包含原插件的辅助 UI、数据清理与反检测逻辑，也不修改 App 本体。\n\n源码由原插件 deb 与目标 App 双向逆向重建，功能等价重写，不依赖原插件的私有框架。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。当前已在 iPhone XS / iOS 16.1.2（roothide）真机验证。安装后请重启白云天气。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-01",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个重建版本，适配白云天气 2.82（build 156）。\n- **会员判定恒真**：hook 两份本地会员判定函数（`0x100153AE4`、`0x1001E15A4`），恒返回 true。\n- **回写拦截**：hook 会员状态写入门禁（`0x10015AF74`），恒返回 false，避免刷新把解锁状态覆盖回非会员。\n- **缓存种子**：启动时向 App Group `group.whitecloud.wuxin` 的 `userkittydata` 写入合法 `UserKittyData`，并回读校验。\n- **注入范围**：Filter 仅 `com.wuxin.WhiteCloud`；bundle / 版本 / build / 入口字节四层探测，不匹配时静默跳过。\n- **真机验收**（iPhone XS / iOS 16.1.2 / roothide）：冷启动解锁、飞行模式离线解锁、会员页显示已订阅且无购买入口、会员功能可用、刷新与杀后台重开不掉锁。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    }
+  ]
+}
