@@ -931,6 +931,27 @@ Name: ShihuoSkipla
 Icon: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/js.json
 
+Package: com.tune.swiftgramcrack
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 172
+Depends: mobilesubstrate
+Conflicts: com.tune.sgcompat
+Replaces: com.tune.sgcompat
+Provides: com.tune.sgcompat
+Filename: rootful/SwiftgramCrack_1.0.1_rootful_arm.deb
+Size: 13484
+MD5sum: 29a6d3ed3de5964356af177a7194b75b
+SHA1: 472417579d23aa3e5936a79d0995a3ac0d5b2a88
+SHA256: d84ee564fb53e9428cdff31c3e40b860cd6eff33b6b1da08c2dbc94737460cbf
+Section: Tweaks
+Description: Swiftgram解锁 Pro，基于13.2开发，仅供学习交流使用。
+Author: Tune
+Name: Swiftgram Crack
+Icon: https://tunezc.github.io/sileodepiction/com.tune.swiftgramcrack/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.swiftgramcrack/js.json
+
 Package: com.tune.trollfools-skip
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -2060,6 +2081,27 @@ Author: Tune
 Name: ShihuoSkipla
 Icon: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/js.json
+
+Package: com.tune.swiftgramcrack
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 172
+Depends: mobilesubstrate
+Conflicts: com.tune.sgcompat
+Replaces: com.tune.sgcompat
+Provides: com.tune.sgcompat
+Filename: rootless/SwiftgramCrack_1.0.1_rootless_arm64.deb
+Size: 13556
+MD5sum: 884655699bf9238f5a7f9ef36082608b
+SHA1: 3805648c3dc349fde9c137e7ff350a73a8597406
+SHA256: 70d3383e373f214b659e4f17cf066caf626b4692cee26d5f2eac7dd8b1268916
+Section: Tweaks
+Description: Swiftgram解锁 Pro，基于13.2开发，仅供学习交流使用。
+Author: Tune
+Name: Swiftgram Crack
+Icon: https://tunezc.github.io/sileodepiction/com.tune.swiftgramcrack/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.swiftgramcrack/js.json
 
 Package: com.tune.torchoffonsleep
 Version: 1.0.0
@@ -3285,6 +3327,27 @@ Author: Tune
 Name: ShihuoSkipla
 Icon: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/js.json
+
+Package: com.tune.swiftgramcrack
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 76
+Depends: mobilesubstrate
+Conflicts: com.tune.sgcompat
+Replaces: com.tune.sgcompat
+Provides: com.tune.sgcompat
+Filename: roothide/SwiftgramCrack_1.0.1_roothide_arm64e.deb
+Size: 10596
+MD5sum: b2974b6ec164f4f475a5d274218ae612
+SHA1: cec7108366a957baf337cbaa8b017186132cff87
+SHA256: fab4dfddb227784dece8efc24c1fe834807ebe46b2956dcdbfc11d961f228aa4
+Section: Tweaks
+Description: Swiftgram解锁 Pro，基于13.2开发，仅供学习交流使用。
+Author: Tune
+Name: Swiftgram Crack
+Icon: https://tunezc.github.io/sileodepiction/com.tune.swiftgramcrack/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.swiftgramcrack/js.json
 
 Package: com.tune.torchoffonsleep
 Version: 1.0.0

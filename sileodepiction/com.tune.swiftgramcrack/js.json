@@ -1,0 +1,107 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#ff6a00",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Swiftgram（`app.swiftgram.ios`）Pro 解锁插件，基于 **Swiftgram 13.2（build 361）** 重写。安装后 Pro 入口与会员态直接解锁，同时恢复复制保护、去除消息广告并启用消息过滤器，正常聊天功能不受影响。\n\n实现方式：原插件通过 `dlsym` 按 Swift 修饰符号定位内部函数，13.2 里 5 个符号只剩 2 个，缺符号就弹「未适配当前版本」。本插件改为探测式安装：存活符号（复制保护两处）直接 hook；去广告通过 REA 定位到的等价激活函数地址，先校验首 16 字节签名，再 hook 为 no-op；Pro 状态则改写 App Group `group.app.swiftgram.ios` 的 `status`，同时 hook `CFPreferencesSetAppValue` 阻止降级回写，并周期性把内存中的 `immediateSGStatus` 强制为 Pro，避免 IQTP 服务端校验把状态刷回去。\n\n插件只注入 Swiftgram 主 App，不修改 IPA。符号或版本不匹配时只写一条日志并跳过对应功能，不弹窗、不崩溃；日志写入 App 容器的 `tmp/swiftgramcrack.log`。deb 已声明 `Conflicts` / `Replaces` / `Provides` 旧的 `com.tune.sgcompat`，安装时自动替换旧包。\n\n已在 iPhone XS / iOS 16.1.2（roothide）真机验证：复制保护、去广告、Pro 入口、消息过滤器逐项生效，冷启动无 watchdog。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启 Swiftgram。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.1",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-11-24",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 包名 / 显示名更名为 `SwiftgramCrack`（原 `SGCompat`）；deb 声明 `Conflicts` / `Replaces` / `Provides: com.tune.sgcompat`，安装时自动替换旧包。\n- 描述精简为「Swiftgram解锁 Pro，基于 13.2 开发」。\n- 修复 Pro 守护并发导致的 Watchdog 崩溃。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-11-22",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个重建版本，适配 Swiftgram 13.2（build 361）。\n- **复制保护**：hook `Postbox.Message.isCopyProtected` 与 `Postbox.Peer.isCopyProtectionEnabled`。\n- **去广告**：按 16 字节签名校验定位 `AdMessagesHistoryContextImpl.activate` 等价函数，hook 为 no-op。\n- **Pro 解锁**：写 App Group `group.app.swiftgram.ios` 的 `status`，hook `CFPreferencesSetAppValue` 阻止降级回写，并周期性强制 `immediateSGStatus` 为 Pro。\n- **消息过滤器**：恢复原插件的过滤器能力。\n- **静默降级**：符号 / 版本不匹配时只写日志并跳过对应功能，不弹窗、不崩溃。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    }
+  ]
+}
