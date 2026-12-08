@@ -1,0 +1,66 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#1e90ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "车票票 eTicket（`com.thedafeige.eTicket`）会员解锁与去广告插件，适配车票票 **2.0.1**。安装后设定页显示会员与自动续期状态（2036 年 · 订阅中），会员权益页显示已解锁权益与「去除应用内所有广告」，行程主页无广告，购票与行程等原有功能保持正常。\n\n实现分四步：关闭 RevenueCat 响应验签；拦截 RevenueCat subscriber 请求并把响应替换为结构完整的有效期订阅 JSON；在 `MemberManager` 更新回调中修正 `RCEntitlementInfos` 的验证状态，让 App 走完整 entitlement 检查链路；最后在 constructor 阶段、RC SDK 读取缓存之前，把同源的伪造 CustomerInfo 写入 RC 的 NSUserDefaults 缓存（suite `com.revenuecat.user_defaults`），并跟随匿名身份轮换迁移条目。冷启动时 RC 直接命中缓存，会员状态秒显（实测 t+0.1~0.2s，早于网络请求 1 秒以上），飞行模式离线同样秒显；首次安装没有缓存时会静默跳过种子，走原有网络路径解锁。\n\n插件通过 plist 白名单只注入 `com.thedafeige.eTicket`，不修改 IPA。验签补丁与目标 2.0.1 主二进制的 opcode 绑定；版本不匹配、关键类 / 方法缺失或 opcode 不符时会静默降级，不影响宿主其它功能。响应中的订阅信息为演示数据，不包含真实凭据。\n\n已在 iPhone XS / iOS 16.1.2（roothide）真机验证：秒显、飞行模式、杀后台重开、身份轮换、首次安装回退与核心功能无回归。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启车票票。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "0.0.1",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-11-22",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个版本，适配车票票 eTicket 2.0.1（`com.thedafeige.eTicket`）。\n- **会员解锁**：设定页显示会员与自动续期状态，会员权益页显示已解锁权益；行程主页去除应用内广告，购票与行程功能保持正常。\n- **验签与响应注入**：关闭 RevenueCat 响应验签；拦截 subscriber 请求，把响应替换为结构完整的有效期订阅 JSON；修正 `RCEntitlementInfos` 验证状态。\n- **缓存种子（秒显）**：constructor 阶段在 RC 读取缓存前写入同源伪造 CustomerInfo，并跟随匿名身份轮换迁移；冷启动缓存回调 t+0.09~0.24s，早于网络 1 秒以上，飞行模式离线同样秒显。\n- **降级与隔离**：版本 / 关键类 / opcode 不匹配时静默降级；plist 白名单仅注入目标 App。\n- **真机验收**（iPhone XS / iOS 16.1.2 / roothide）：连续 7 次冷启动稳定生效、首次安装无缓存走网络路径、无 eTicket / tweak 崩溃。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    }
+  ]
+}

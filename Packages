@@ -409,6 +409,25 @@ Name: ChaoxingLaunchAdBlock
 Icon: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/js.json
 
+Package: com.tune.chepiaopiao
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: rootful/com.tune.chepiaopiao_0.0.1_rootful_arm.deb
+Size: 10512
+MD5sum: cabbade18a65e08c21e91beb14f9ae77
+SHA1: 8a2cc9724912b5c0f40ddd0660c1df51dc133225
+SHA256: f841004236415a802d6d5b455eb088cb3c318b7693d2d09941431107031364cf
+Section: Tweaks
+Priority: optional
+Description: 车票票 eTicket 会员权益解锁插件，启用会员状态并移除应用内广告，同时保留正常购票与行程功能。
+Author: Tune
+Name: 车票票解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.chepiaopiao/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chepiaopiao/js.json
+
 Package: com.tune.coolapk.noads
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -1501,6 +1520,25 @@ Author: tune
 Name: ChaoxingLaunchAdBlock
 Icon: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/js.json
+
+Package: com.tune.chepiaopiao
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: rootless/com.tune.chepiaopiao_0.0.1_rootless_arm64.deb
+Size: 10592
+MD5sum: ad699c2e86dcb201260f30ba179fdb4d
+SHA1: 4583dfaa8ca600337838b68cfa002a9ba43cee7f
+SHA256: 38447f2731fa04d76dcfad3fac9e5611347fed1c07665461fba473b76dc4d02a
+Section: Tweaks
+Priority: optional
+Description: 车票票 eTicket 会员权益解锁插件，启用会员状态并移除应用内广告，同时保留正常购票与行程功能。
+Author: Tune
+Name: 车票票解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.chepiaopiao/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chepiaopiao/js.json
 
 Package: com.tune.coolapk.noads
 Version: 1.0.0
@@ -2692,6 +2730,25 @@ Author: tune
 Name: ChaoxingLaunchAdBlock
 Icon: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/js.json
+
+Package: com.tune.chepiaopiao
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 76
+Depends: mobilesubstrate
+Filename: roothide/com.tune.chepiaopiao_0.0.1_roothide_arm64e.deb
+Size: 8400
+MD5sum: 671d3f662b4fbe29008df1addf7109bb
+SHA1: e9fe716b672b1487ec875767b049875b698548ba
+SHA256: f1fce7b0dab9bc342c7fa7d5fe0d491275c1c1e563febd2b582d3362762d5517
+Section: Tweaks
+Priority: optional
+Description: 车票票 eTicket 会员权益解锁插件，启用会员状态并移除应用内广告，同时保留正常购票与行程功能。
+Author: Tune
+Name: 车票票解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.chepiaopiao/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chepiaopiao/js.json
 
 Package: com.tune.coolapk.noads
 Version: 1.0.0
