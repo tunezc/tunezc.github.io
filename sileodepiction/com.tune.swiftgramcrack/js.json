@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Swiftgram（`app.swiftgram.ios`）Pro 解锁插件，解锁 App 的 Pro 会员功能。基于 Swiftgram **13.2（build 361）** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\n安装后请重启 Swiftgram。"
+          "markdown": "Swiftgram（`app.swiftgram.ios`）Pro 解锁插件，解锁 App 的 Pro 会员功能。基于 Swiftgram **13.2（build 361）** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。"
         },
         {
           "class": "DepictionSpacerView",
