@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Swiftgram（`app.swiftgram.ios`）Pro 解锁插件，解锁 App 的 Pro 会员功能。基于 Swiftgram **13.2（build 361）** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\ndeb 会替换旧的 `com.tune.sgcompat`，安装时自动替换旧包。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启 Swiftgram。"
+          "markdown": "Swiftgram（`app.swiftgram.ios`）Pro 解锁插件，解锁 App 的 Pro 会员功能。基于 Swiftgram **13.2（build 361）** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\n安装后请重启 Swiftgram。"
         },
         {
           "class": "DepictionSpacerView",
@@ -54,7 +54,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 修复可能导致 App 崩溃的问题。\n- 包名 / 显示名更改为 `SwiftgramCrack`，安装时自动替换旧的 `com.tune.sgcompat`。"
+          "markdown": "- 修复可能导致 App 崩溃的问题。"
         },
         {
           "class": "DepictionSpacerView",

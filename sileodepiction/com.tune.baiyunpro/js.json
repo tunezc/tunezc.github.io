@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "白云天气（`com.wuxin.WhiteCloud`）会员解锁插件，解锁 App 的会员功能。基于白云天气 **2.82（build 156）** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\n软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启白云天气。"
+          "markdown": "白云天气（`com.wuxin.WhiteCloud`）会员解锁插件，解锁 App 的会员功能。基于白云天气 **2.82（build 156）** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\n安装后请重启白云天气。"
         },
         {
           "class": "DepictionSpacerView",
