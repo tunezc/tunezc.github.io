@@ -391,6 +391,24 @@ Name: ChaoxingLaunchAdBlock
 Icon: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/js.json
 
+Package: com.tune.coolapk.noads
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: rootful/CoolapkNoAd_1.0.0_rootful_arm.deb
+Size: 7052
+MD5sum: 476127f9f1873ea75c18d63f1beaba1f
+SHA1: f9ee5d6bd61568eb8d226d425934895e558a1762
+SHA256: aac99d0ddd7c7b0a6fa625565a6cc331b2919d5df0b4050ff9cd0de5d2e3ec9b
+Section: Tweaks
+Description: 酷安去广告（开屏 / 信息流 / 详情页广告），基于酷安 16.7.3 适配
+Author: Tune
+Name: 酷安 NoAd
+Icon: https://tunezc.github.io/sileodepiction/com.tune.coolapk.noads/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.coolapk.noads/js.json
+
 Package: com.tune.ctrip-nosplash
 Version: 0.1.0
 Architecture: iphoneos-arm
@@ -1391,6 +1409,24 @@ Author: tune
 Name: ChaoxingLaunchAdBlock
 Icon: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/js.json
+
+Package: com.tune.coolapk.noads
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: rootless/CoolapkNoAd_1.0.0_rootless_arm64.deb
+Size: 7108
+MD5sum: 14a75f6badb98e5b603ced4283a12abc
+SHA1: c974451030b4eb2a5073e4f0786de3db6a654149
+SHA256: ae601dadd1f53a25eefa2a645c1597e23e0c0d95aea3e724ea0238df133898ef
+Section: Tweaks
+Description: 酷安去广告（开屏 / 信息流 / 详情页广告），基于酷安 16.7.3 适配
+Author: Tune
+Name: 酷安 NoAd
+Icon: https://tunezc.github.io/sileodepiction/com.tune.coolapk.noads/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.coolapk.noads/js.json
 
 Package: com.tune.ctrip-nosplash
 Version: 0.1.0
@@ -2490,6 +2526,24 @@ Author: tune
 Name: ChaoxingLaunchAdBlock
 Icon: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.chaoxinglaunchadblock/js.json
+
+Package: com.tune.coolapk.noads
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: roothide/CoolapkNoAd_1.0.0_roothide_arm64e.deb
+Size: 7060
+MD5sum: 8cdc538bee8aa65274ddc4b3fdb482dc
+SHA1: b0d0f0c7ed9cc3dee31a400f8b0934bfa2c63ba4
+SHA256: 579819018c691dd6a1d770d4120f124740986e3fede13b563658b03bf719b2c4
+Section: Tweaks
+Description: 酷安去广告（开屏 / 信息流 / 详情页广告），基于酷安 16.7.3 适配
+Author: Tune
+Name: 酷安 NoAd
+Icon: https://tunezc.github.io/sileodepiction/com.tune.coolapk.noads/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.coolapk.noads/js.json
 
 Package: com.tune.ctrip-nosplash
 Version: 0.1.0

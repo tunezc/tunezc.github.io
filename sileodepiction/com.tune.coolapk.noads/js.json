@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#00a86b",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "酷安（`com.coolapk.app`）去广告插件，处理 **开屏广告**、**信息流 / 帖子广告**、**详情页 / 评论区广告**。适配酷安 **16.7.3（build 2611121）**。\n\n开屏环节直接拦截穿山甲（CSJ / Pangle）的开屏判定与 ABU 聚合加载入口，同时覆盖酷安自营 TXAd 的拉取链路；信息流与详情页则掐断 `GMNativeAdsManager` / `CSJNativeAdsManager` 的原生广告加载；最后对 `setAdslot:`、`setAdMarkup:`、`setAdData:` 做兜底，丢弃已经灌入的原生广告数据。\n\n正式版在编译期移除全部日志能力，不建日志文件、不写 `NSLog`，拦截函数里只保留必要动作；需要排障时可使用调试构建，在酷安数据容器的 `tmp/` 下生成安装报告与命中日志。\n\n插件只注入酷安进程，不改动服务端、不上传任何数据，卸载即恢复原生行为。软件源按设备架构分发 roothide / rootless / rootful 三种包，包标识相同，请勿在同一环境重复安装；目前 roothide 已在真机实测，rootless 与 rootful 可编译但未做设备安装验证。安装后请重启酷安。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub",
+          "action": "https://github.com/tunecc/CoolapkNoAd",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-01",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "首个正式版，适配酷安 16.7.3（`com.coolapk.app` build 2611121）。\n\n- **开屏**：拦截 CSJ / Pangle 开屏判定与 ABU 聚合加载入口，覆盖酷安自营 TXAd 开屏拉取。\n- **信息流 / 详情页**：掐断 `GMNativeAdsManager` / `CSJNativeAdsManager` 的原生广告加载。\n- **兜底**：原生广告数据灌入（`setAdslot:` / `setAdMarkup:` / `setAdData:`）参数丢弃。\n- **工程**：安装报告 + 可选命中日志；release / debug / probe / feedprobe 四档构建。\n- **打包**：提供 roothide / rootless / rootful 三条产物线；roothide 已实测，rootless / rootful 可编译但未在设备实测。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    }
+  ]
+}
