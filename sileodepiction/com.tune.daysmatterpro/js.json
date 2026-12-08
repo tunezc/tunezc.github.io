@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "倒数日 / Days Matter（`com.chii.idays`）VIP 解锁插件，基于 Days Matter **5.6** 重构实现。解锁后会员页显示已解锁，主屏幕图标自定义、密码保护、强提醒、精确时间显示、高亮突出、事件颜色与图标等 Pro 功能均可直接使用。\n\n解锁走 App 自身的判定链：hook `DMInAppPurchaseHandler` 的 `+isProVersionPurchased`，恒返回已购买；hook `CLInAppPurchaseFeatureManager` 的 `isUnlockedForFeature:excludeProduct:`、`isAllFeaturesUnlocked`、`isExpiredForFeature:`，让功能级判定直接放行；最后对 `CLInAppPurchaseProduct` 的 `isActive` 做产品级兜底，只伪装 `lv001` 与 `com.chii.idays.pro.monthly` 两个 Pro 产品，不影响打赏等其它内购。\n\n源码由原插件 deb 与 Days Matter 本体双向逆向后重建，只保留解锁核心。原版的插件自授权体系（网络验证、IDFA 绑定、LockState）与反调试 / 反篡改自毁逻辑全部移除：dylib 无网络符号与 URL，不会向任何服务器发请求，也不会清除 App 数据。\n\niOS 16.1.2（roothide）真机验证通过：解锁生效、Pro 选项可正常保存、新建 / 编辑 / 删除等核心功能无回归、连续前台 5 分钟稳定；Frida attach 不触发任何清理。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启倒数日。"
+          "markdown": "倒数日 / Days Matter（`com.chii.idays`）会员解锁插件，解锁 App 的 VIP / Pro 功能。基于 Days Matter **5.6** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\n软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启倒数日。"
         },
         {
           "class": "DepictionSpacerView",
@@ -54,7 +54,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 首个重建版本，适配 Days Matter 5.6（`com.chii.idays`）。\n- **会员判定**：hook `+[DMInAppPurchaseHandler isProVersionPurchased]`，恒返回已购买。\n- **功能级判定**：hook `CLInAppPurchaseFeatureManager` 的 `isUnlockedForFeature:excludeProduct:`、`isAllFeaturesUnlocked`、`isExpiredForFeature:`，Pro 功能直接放行。\n- **产品级兜底**：仅对 `lv001` 与 `com.chii.idays.pro.monthly` 伪装 `isActive`，不影响其它内购产品。\n- **移除原版包袱**：不含插件自授权（网络验证 / IDFA / LockState）与反调试、反篡改、清数据逻辑；dylib 无网络符号与 URL。\n- **真机验收**（iOS 16.1.2 / roothide）：解锁生效、Pro 选项可保存、新建 / 编辑 / 删除冒烟通过、5 分钟前台稳定、Frida attach 无副作用。"
+          "markdown": "- 首个版本，适配 Days Matter 5.6，解锁 VIP / Pro 功能。"
         },
         {
           "class": "DepictionSpacerView",

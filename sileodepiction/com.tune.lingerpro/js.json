@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "去留（Linger，`com.libowang.Linger.Global` / `com.libowang.Linger`）会员功能本地增强插件，适配去留 **1.62.1**。安装后 App 的会员状态按终身会员处理：会员页显示 Pro、相关会员功能可用，重启后状态仍保持。\n\n实现分四层：网络层拦截发往 RevenueCat（`api.revenuecat.com` / `api.rc-backup.com`）的请求，剥离 ETag 条件头避免 304 空响应，并把订阅验证响应改写为已授权形态（3 组 entitlement 与同名 subscription 成对注入）；原生层用 `MSHookFunction` 关闭 RevenueCat 签名验证、强制 `LingerStoreModel.apply` 的 `isPro`、让有效性分类器恒返回 valid，并抑制未定态覆盖；最后交给 App 自己的 `AppGroupLingerProStatusStore` 持久化，重启后由本地状态直接恢复 Pro。\n\n插件只注入去留主 App（Global 与国内版 bundle 都在 Filter 内），不修改 IPA。所有原生补丁在安装前都会校验 RC 公钥锚点与函数序言，App 更新导致偏移漂移时自动跳过，只失效、不崩溃；届时需要重新定位偏移适配。\n\n包名由旧的 `com.tune.quliurestore` 变更为 `com.tune.lingerpro`，deb 已声明 `Conflicts` / `Replaces`，安装时自动替换旧包。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启去留。"
+          "markdown": "去留（Linger，`com.libowang.Linger.Global` / `com.libowang.Linger`）会员解锁插件，解锁 App 的会员功能。基于去留 **1.62.1** 适配，后续版本可能失效，需要重新适配。\n\n本插件仅供学习交流使用，请在下载后 24 小时内删除。使用本插件产生的任何后果由使用者自行承担，作者不承担任何责任。\n\n包名由 `com.tune.quliurestore` 变更为 `com.tune.lingerpro`，安装时会自动替换旧包。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启去留。"
         },
         {
           "class": "DepictionSpacerView",
@@ -54,7 +54,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 首个版本，适配去留 1.62.1（`com.libowang.Linger.Global` / `com.libowang.Linger`）。\n- **网络层**：拦截 RevenueCat 请求并改写订阅响应；剥离 `If-None-Match` / `If-Modified-Since` / `X-RevenueCat-ETag`，避免 304 空体导致改写不生效；entitlement 与同名 subscription 成对注入，满足 SDK 解码约束。\n- **原生层**：`Signing.verificationMode` 恒为 disabled；`LingerStoreModel.apply` 强制 `isPro=1`；有效性分类器恒返回 valid；`applyUnresolved` 空转；`RCEntitlementInfos` / `RCEntitlementInfo` 的 `verification` getter 恒为 verified。\n- **持久化**：解锁结果由 App 自己的 App Group `lingerProStatus` 保存，重启后直接恢复 Pro。\n- **稳定性**：原生补丁安装前校验 RC 公钥锚点与函数序言，偏移漂移时自动跳过，不崩溃；同一 IMP 只 hook 一次，避免 ellekit trampoline 递归。\n- **包名变更**：由 `com.tune.quliurestore` 改为 `com.tune.lingerpro`，自动替换旧包。"
+          "markdown": "- 首个版本，适配去留 1.62.1，解锁会员功能。\n- 包名由 `com.tune.quliurestore` 变更为 `com.tune.lingerpro`，安装时自动替换旧包。"
         },
         {
           "class": "DepictionSpacerView",
