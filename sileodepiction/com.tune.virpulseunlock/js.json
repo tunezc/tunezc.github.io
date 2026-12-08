@@ -1,0 +1,107 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#2f9bff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "VirPulse（`com.kaisir.VirPulse`）会员解锁插件，解锁 **Pro 会员** 在手机 App 与手表 / 小组件上的会员状态和受限功能。基于 VirPulse **1.3.39（build 416）** 开发，要求 iOS 17.0 及以上。\n\nApp 的会员门控分三层处理：手表 / 小组件读取 App Group 里的订阅快照（`virpulse.watch.subscriptionAccess.v1`）时直接伪造 Pro 状态；手机侧翻转 SwiftData / CoreData 中的 `SubscriptionEntitlement` 授权记录；主界面则 hook `SubscriptionAccess` 投影函数，把返回结构里的 `isPro` 置为 true。投影值是 UI 侧会员状态的共享来源，因此 Profile、会员详情页和各功能入口会同步显示已解锁，不会出现部分页面仍显示免费版的错位。\n\n0.1.1 起不再依赖固定版本偏移：固定签名失配后，会在 `__TEXT` 内按 44 字节签名重新定位投影函数；仍未命中时退回 40 字节 + ADRP/ADD 形状筛选，取离原偏移最近者照常 hook，因此 App 小版本升级后解锁不会静默停用。已在 VirPulse 1.3.39 真机验证冷启动、杀后台重开与飞行模式离线启动。\n\n插件只注入 VirPulse 主 App，不修改 IPA、不改动服务端、不上传任何数据，卸载即恢复。软件源按设备架构分发 rootful / rootless / roothide 三种包，包标识相同，请勿在同一环境重复安装。安装后请重启 VirPulse。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "0.1.1",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-08",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **版本漂移自动重定位**：48 字节固定签名失配后，在 `__TEXT` 内按 44 字节签名重定位投影函数；44 字节未命中时退回 40 字节 + ADRP/ADD 形状筛选，取离原偏移最近者照常 hook，App 升级后不再停用解锁。\n- 主机台架三场景验证通过：原样、整体平移 +0x400、篡改 ADRP 立即数。\n- 真机验证：安装后 Profile 显示 Lifetime，投影 hook 快路径正常，无崩溃。\n- 新增 rootful / rootless / roothide 三产物线统一打包入口；修正 control 架构为 `iphoneos-arm`，避免污染 rootful 产物。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "0.1.0",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-08",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个版本，解锁 VirPulse Pro 会员（手机 + 手表 / 小组件）。\n- 三层解锁：App Group 订阅快照伪造、CoreData `SubscriptionEntitlement` 授权翻转、`SubscriptionAccess` 投影函数 hook。\n- 仅注入 `com.kaisir.VirPulse`，依赖 `firmware (>= 17.0)` 与 MobileSubstrate。\n- 真机验收：冷启动秒显、杀后台重开保持、飞行模式离线生效，核心功能无回归。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    }
+  ]
+}
