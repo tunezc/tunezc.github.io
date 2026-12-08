@@ -517,6 +517,26 @@ Name: 京东去开屏广告
 Icon: https://tunezc.github.io/sileodepiction/com.tune.jdnosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.jdnosplash/js.json
 
+Package: com.tune.lingerpro
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tune <tune@localhost>
+Installed-Size: 208
+Depends: mobilesubstrate
+Conflicts: com.tune.quliurestore
+Replaces: com.tune.quliurestore
+Filename: rootful/LingerPro_1.0.0_rootful_arm.deb
+Size: 19784
+MD5sum: 819b6865e28800b6b461028207069ac2
+SHA1: 473833558d93be4393dea27d2e71f0442c47150b
+SHA256: 275e74846cf2a0a3748b9354e27208bf45324cb54e3976fb7a3f875d33f95007
+Section: Tweaks
+Description: 去留（Linger）会员功能本地增强插件。当前适配去留 1.62.1（com.libowang.Linger.Global），宿主更新后可能失效，需重新适配。仅供学习交流使用。
+Author: Tune
+Name: Linger Pro
+Icon: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/js.json
+
 Package: com.tune.loonpolicykeep
 Version: 0.1.0
 Architecture: iphoneos-arm
@@ -1607,6 +1627,26 @@ Author: Tune
 Name: 京东去开屏广告
 Icon: https://tunezc.github.io/sileodepiction/com.tune.jdnosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.jdnosplash/js.json
+
+Package: com.tune.lingerpro
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Tune <tune@localhost>
+Installed-Size: 208
+Depends: mobilesubstrate
+Conflicts: com.tune.quliurestore
+Replaces: com.tune.quliurestore
+Filename: rootless/LingerPro_1.0.0_rootless_arm64.deb
+Size: 19864
+MD5sum: 2bc90a817b0a4ac3f235ea61b3a65a39
+SHA1: d7fa19a966b99ca32187804b6684b282e9f5b64e
+SHA256: a12fff4ea854a12bbb88859259214009406c2ac4f8e11750c9b87e169205d551
+Section: Tweaks
+Description: 去留（Linger）会员功能本地增强插件。当前适配去留 1.62.1（com.libowang.Linger.Global），宿主更新后可能失效，需重新适配。仅供学习交流使用。
+Author: Tune
+Name: Linger Pro
+Icon: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/js.json
 
 Package: com.tune.loonpolicykeep
 Version: 0.1.0
@@ -2778,6 +2818,26 @@ Author: Tune
 Name: 京东去开屏广告
 Icon: https://tunezc.github.io/sileodepiction/com.tune.jdnosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.jdnosplash/js.json
+
+Package: com.tune.lingerpro
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Tune <tune@localhost>
+Installed-Size: 96
+Depends: mobilesubstrate
+Conflicts: com.tune.quliurestore
+Replaces: com.tune.quliurestore
+Filename: roothide/LingerPro_1.0.0_roothide_arm64e.deb
+Size: 14556
+MD5sum: c3149c2f21e69fb04166d538acf16ba2
+SHA1: 62b38da06f3f27bee4f79e1b80dd3a76c76767bd
+SHA256: 30472f5aa11810c9ebc54bb1b304db72d7d59e4cbadc7e612d03722a444aad17
+Section: Tweaks
+Description: 去留（Linger）会员功能本地增强插件。当前适配去留 1.62.1（com.libowang.Linger.Global），宿主更新后可能失效，需重新适配。仅供学习交流使用。
+Author: Tune
+Name: Linger Pro
+Icon: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/js.json
 
 Package: com.tune.loonpolicykeep
 Version: 0.1.0
