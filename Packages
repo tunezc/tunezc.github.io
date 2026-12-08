@@ -445,6 +445,24 @@ Name: 携程旅行去开屏广告
 Icon: https://tunezc.github.io/sileodepiction/com.tune.ctrip-nosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.ctrip-nosplash/js.json
 
+Package: com.tune.daysmatterpro
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: rootful/DaysMatterPro_0.0.1_rootful_arm.deb
+Size: 4288
+MD5sum: df47f117df501a018e4ed9ef6bbc965f
+SHA1: d10b7008c85547191a5719f8329959bd4fbd67ca
+SHA256: 48c3a55dcbaeb20d9c8710cfaaed204328187463262cd155879f7dbd266bda64
+Section: Tweaks
+Description: 解锁 Days Matter(倒数日)的 Pro 会员功能:主屏幕图标自定义、密码保护、强提醒、精确时间显示、高亮突出、事件颜色与图标等全部 Pro 特性。
+Author: Tune
+Name: 倒数日 VIP 解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.daysmatterpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.daysmatterpro/js.json
+
 Package: com.tune.dmkjnosplash
 Version: 0.0.5
 Architecture: iphoneos-arm
@@ -1499,6 +1517,24 @@ Author: Tune
 Name: 携程旅行去开屏广告
 Icon: https://tunezc.github.io/sileodepiction/com.tune.ctrip-nosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.ctrip-nosplash/js.json
+
+Package: com.tune.daysmatterpro
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: rootless/DaysMatterPro_0.0.1_rootless_arm64.deb
+Size: 4360
+MD5sum: b9e80bc21ca08975bb4cb78e9c57a575
+SHA1: 92c5aef695708efe41b07e3bc1aca72f219ebfa2
+SHA256: 1841fefe4d349e167380f5e972c83c017a80799c7116178b9ec05e6479398e00
+Section: Tweaks
+Description: 解锁 Days Matter(倒数日)的 Pro 会员功能:主屏幕图标自定义、密码保护、强提醒、精确时间显示、高亮突出、事件颜色与图标等全部 Pro 特性。
+Author: Tune
+Name: 倒数日 VIP 解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.daysmatterpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.daysmatterpro/js.json
 
 Package: com.tune.dmkjnosplash
 Version: 0.0.5
@@ -2652,6 +2688,24 @@ Author: Tune
 Name: 携程旅行去开屏广告
 Icon: https://tunezc.github.io/sileodepiction/com.tune.ctrip-nosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.ctrip-nosplash/js.json
+
+Package: com.tune.daysmatterpro
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 72
+Depends: mobilesubstrate
+Filename: roothide/DaysMatterPro_0.0.1_roothide_arm64e.deb
+Size: 3408
+MD5sum: c597c07932653d9d06a75c3ce75990d1
+SHA1: 4206b5085222a3253800e9726e300ce67e073f5b
+SHA256: f54c0b38f971f72622616d3096326d06bea46838d1d5a8d41a0161e179849518
+Section: Tweaks
+Description: 解锁 Days Matter(倒数日)的 Pro 会员功能:主屏幕图标自定义、密码保护、强提醒、精确时间显示、高亮突出、事件颜色与图标等全部 Pro 特性。
+Author: Tune
+Name: 倒数日 VIP 解锁
+Icon: https://tunezc.github.io/sileodepiction/com.tune.daysmatterpro/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.daysmatterpro/js.json
 
 Package: com.tune.dmkjnosplash
 Version: 0.0.5
