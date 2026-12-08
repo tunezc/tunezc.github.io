@@ -2326,6 +2326,24 @@ Name: WatchFix
 Icon: https://tunezc.github.io/sileodepiction/cn.fkj233.watchfix.mod/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/cn.fkj233.watchfix.mod/js.json
 
+Package: cn.zqbb.appdata
+Version: 1.5.0-5
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 356
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, netskao.appdata-rootless
+Filename: roothide/cn.zqbb.appdata_1.5.0-5-fila-only_iphoneos-arm64e.deb
+Size: 78078
+MD5sum: cddedb3cb718fe0b8e35bf75629321fd
+SHA1: 63f315ea57d10bccaa9710a0f8cc10fb5de03083
+SHA256: bb2ad2d4b3a906d8fd7ad3f6b1ef15a7ee9948bb8c083057090ae9da9ce96cd9
+Section: Tweaks
+Description: View & Manage Applications Data from your Home Screen
+Author: Fouad Raheb <support@fouadraheb.com>
+Name: Hello AppData
+SileoDepiction: https://tunezc.github.io/sileodepiction/cn.zqbb.appdata/js.json
+
 Package: com.34306.watched
 Version: 2.1
 Architecture: iphoneos-arm64e
