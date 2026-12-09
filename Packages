@@ -3328,6 +3328,27 @@ Author: tune
 Name: PhotoZoomSkip
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.photozoomskip/js.json
 
+Package: com.tune.quickccdismiss
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate
+Conflicts: com.anthopak.quickccdismiss
+Replaces: com.anthopak.quickccdismiss
+Filename: roothide/com.tune.quickccdismiss_1.1_iphoneos-arm64e.deb
+Size: 98590
+MD5sum: 2f56ea36a8ada3fac24e61dbbac15134
+SHA1: 387bf7f46db46cb6136c2c4e132fdb98abc882c5
+SHA256: f3d3addfb40bb9a3f6a8c6b23a6c817d158b585614056467074c80d3799028d0
+Section: Tweaks
+Homepage: https://tunezc.github.io/
+Description: 在控制中心的展开模块中通过手势快速关闭控制中心，可调整关闭速度和触感。1.1 移除了 Cephei 和 CepheiPrefs 依赖，修复设置页与关闭手势在 iOS 18 上的兼容性问题，已在 iOS 17 和 iOS 18.4 真机验证。
+Author: AnthoPak <anthopakdev@gmail.com>
+Name: QuickCCDismiss
+Icon: https://tunezc.github.io/sileodepiction/com.tune.quickccdismiss/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.quickccdismiss/js.json
+
 Package: com.tune.sfskipsplash
 Version: 0.0.1
 Architecture: iphoneos-arm64e
