@@ -2755,6 +2755,24 @@ Name: 白云天气解锁
 Icon: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.baiyunpro/js.json
 
+Package: com.tune.betterccbrightness
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Local Build
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 18.0)
+Conflicts: com.level3tjg.betterccbrightness
+Replaces: com.level3tjg.betterccbrightness
+Filename: roothide/com.tune.betterccbrightness_1.0.3_iphoneos-arm64e.deb
+Size: 35732
+MD5sum: 21d117175f1dbb8e839dab36c594f45c
+SHA1: 78145d51c45a374aadcec9fd2745c83b0b0db884
+SHA256: 202eb67a877961465c418da844e41e4188fbe35ea420b70014de906c00550689
+Section: Tweaks
+Description: 适配 iOS 18，在控制中心展开亮度面板即可切换自动亮度、自动锁定并调节降低白点值的强度。
+Author: level3tjg
+Name: BetterCCBrightness
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.betterccbrightness/js.json
+
 Package: com.tune.chaoxinglaunchadblock
 Version: 0.0.2
 Architecture: iphoneos-arm64e
