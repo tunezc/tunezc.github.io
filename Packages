@@ -895,6 +895,24 @@ Author: tune
 Name: PhotoZoomSkip
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.photozoomskip/js.json
 
+Package: com.tune.pinyincontacts
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: rootful/PinyinContacts_1.0.0_rootful_arm.deb
+Size: 12788
+MD5sum: ab48d66c61d260a8f5b65563c0a6d6b7
+SHA1: c23ae5f83a53834986e25be63a5651a1d47860ae
+SHA256: b5dec61ca2f7e967aff39ce38c008a9130cddd12b34146790de82875c364cc4f
+Section: Tweaks
+Description: 系统语言非中文时，让通讯录与电话 App 中的中文联系人按拼音 A–Z 分区、分区内按拼音排序，并修正常见多音字姓氏读音；不修改通讯录数据库。
+Author: Tune
+Name: Pinyin Contacts
+Icon: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/js.json
+
 Package: com.tune.settingsnest
 Version: 0.1.5
 Architecture: iphoneos-arm
@@ -2084,6 +2102,24 @@ Description: 照片直接删除和无限放大，抄的蜗牛的PhotoSkipDelAndI
 Author: tune
 Name: PhotoZoomSkip
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.photozoomskip/js.json
+
+Package: com.tune.pinyincontacts
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: rootless/PinyinContacts_1.0.0_rootless_arm64.deb
+Size: 12818
+MD5sum: 627f843ff3eba5368d7f911cabe6d201
+SHA1: a390335f4181a2b0003e3855b944f0c7a84318bb
+SHA256: 17b80ec15f5502e2c4e78516c1055e3222e8ce33d5b3155e25b7a7a3dee8f912
+Section: Tweaks
+Description: 系统语言非中文时，让通讯录与电话 App 中的中文联系人按拼音 A–Z 分区、分区内按拼音排序，并修正常见多音字姓氏读音；不修改通讯录数据库。
+Author: Tune
+Name: Pinyin Contacts
+Icon: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/js.json
 
 Package: com.tune.settingsnest
 Version: 0.1.5
@@ -3405,6 +3441,24 @@ Description: 照片直接删除和无限放大，抄的蜗牛的PhotoSkipDelAndI
 Author: tune
 Name: PhotoZoomSkip
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.photozoomskip/js.json
+
+Package: com.tune.pinyincontacts
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 76
+Depends: mobilesubstrate
+Filename: roothide/PinyinContacts_1.0.0_roothide_arm64e.deb
+Size: 9542
+MD5sum: 3ae8c77206e6b44d33425db5a40ed3ef
+SHA1: afaa5b003ac1bd61d8895d282fb06f64a2c17016
+SHA256: 6949f367a89933792ccb22748987eb98ddc1971de1d0011c76056e94e161e148
+Section: Tweaks
+Description: 系统语言非中文时，让通讯录与电话 App 中的中文联系人按拼音 A–Z 分区、分区内按拼音排序，并修正常见多音字姓氏读音；不修改通讯录数据库。
+Author: Tune
+Name: Pinyin Contacts
+Icon: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/js.json
 
 Package: com.tune.quickccdismiss
 Version: 1.1
