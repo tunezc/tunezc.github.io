@@ -1080,6 +1080,27 @@ Name: Sileo
 Icon: https://tunezc.github.io/sileodepiction/org.tune.sileo/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/org.tune.sileo/js.json
 
+Package: org.tune.sileo
+Version: 2.5.1-19
+Architecture: iphoneos-arm
+Maintainer: Amy While <me@anamy.gay>
+Installed-Size: 11692
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, liblzma5
+Conflicts: org.coolstar.sileo
+Replaces: org.coolstar.sileo
+Provides: org.coolstar.sileo (= 2.5.1-19)
+Filename: rootful/Sileo_2.5.1-19_rootful_arm.deb
+Size: 3239584
+MD5sum: fff09e8b63a49daca27923df1b491d09
+SHA1: 5f0a1b67814a4499133aa8fcc9297528081383d4
+SHA256: 228af769f1dd0e244865fd42fc807e6e8b5177b3662146185a37ee4180426089
+Section: Applications
+Description: Tune 维护的 RootHide Sileo：内置安装队列转换、跨源版本选择、安装包下载分享、更新屏蔽、描述翻译与更保守的隐私默认；适用于 iOS 15 及以上。
+Author: Amy While <me@anamy.gay>
+Name: Sileo
+Icon: https://tunezc.github.io/sileodepiction/org.tune.sileo/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/org.tune.sileo/js.json
+
 Package: cn.fkj233.watchfix.mod
 Version: 2.0.2
 Architecture: iphoneos-arm64
@@ -2343,6 +2364,27 @@ Size: 3237300
 MD5sum: 9b9ebff24f605b44cfb3d7e6f9bd2ef4
 SHA1: 776c465ff5e3b208750f170e59c96139e538fa21
 SHA256: 49e752fc8267487c4a5a3d730e39bbf012133187e7565080495bc372259e1ac5
+Section: Applications
+Description: Tune 维护的 RootHide Sileo：内置安装队列转换、跨源版本选择、安装包下载分享、更新屏蔽、描述翻译与更保守的隐私默认；适用于 iOS 15 及以上。
+Author: Amy While <me@anamy.gay>
+Name: Sileo
+Icon: https://tunezc.github.io/sileodepiction/org.tune.sileo/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/org.tune.sileo/js.json
+
+Package: org.tune.sileo
+Version: 2.5.1-19
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Installed-Size: 11692
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, liblzma5
+Conflicts: org.coolstar.sileo
+Replaces: org.coolstar.sileo
+Provides: org.coolstar.sileo (= 2.5.1-19)
+Filename: rootless/Sileo_2.5.1-19_rootless_arm64.deb
+Size: 3238916
+MD5sum: 6942eb2396e1214c12f27580a86a0182
+SHA1: 62b6610ded63105fcded43ce25ab96c1dfd6f01d
+SHA256: 7a2a4c7b2430e9368c2d2f1a9fe9ef7f428b6667164931634d16daee9feef66c
 Section: Applications
 Description: Tune 维护的 RootHide Sileo：内置安装队列转换、跨源版本选择、安装包下载分享、更新屏蔽、描述翻译与更保守的隐私默认；适用于 iOS 15 及以上。
 Author: Amy While <me@anamy.gay>
@@ -3721,6 +3763,27 @@ Size: 3483984
 MD5sum: db119ada2d1595441df428f840ccd52f
 SHA1: d78f35bcf52bd7d6758dda8b9142d3a2fdba92a4
 SHA256: 183d6be2466237e6713a7fa3de6b0a01596aeef0fd0a1c2ada2a9c692ff50b39
+Section: Applications
+Description: Tune 维护的 RootHide Sileo：内置安装队列转换、跨源版本选择、安装包下载分享、更新屏蔽、描述翻译与更保守的隐私默认；适用于 iOS 15 及以上。
+Author: Amy While <me@anamy.gay>
+Name: Sileo
+Icon: https://tunezc.github.io/sileodepiction/org.tune.sileo/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/org.tune.sileo/js.json
+
+Package: org.tune.sileo
+Version: 2.5.1-19
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Installed-Size: 12740
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, bash, ldid, findutils, grep, sed, libiosexec1
+Conflicts: org.coolstar.sileo
+Replaces: org.coolstar.sileo
+Provides: org.coolstar.sileo (= 2.5.1-19)
+Filename: roothide/Sileo_2.5.1-19_roothide_arm64e.deb
+Size: 3486152
+MD5sum: 87bc7823b13c930cd8bafd0853b6da3c
+SHA1: e818755dffd5f428ec141e90cd76d0bf8178d93c
+SHA256: 155caa459380b384db35a9c8e07b0ec5d84b56f46917d4f99fdd0464fc04ac2a
 Section: Applications
 Description: Tune 维护的 RootHide Sileo：内置安装队列转换、跨源版本选择、安装包下载分享、更新屏蔽、描述翻译与更保守的隐私默认；适用于 iOS 15 及以上。
 Author: Amy While <me@anamy.gay>
