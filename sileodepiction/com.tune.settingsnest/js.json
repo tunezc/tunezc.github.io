@@ -10,47 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "在设置首页账户下方加入一个「插件」入口，把 PreferenceLoader 的插件集中收纳在这里，首页不再被十几条插件行铺满。入口本身没有设置项；点开后按原顺序列出已安装插件，可进入各自的设置页。\n\n**0.1.5 的适配**\n\n- 同时提供 rootful、rootless、roothide 三种安装包，三条线均按原生 Theos scheme 独立构建。\n- roothide 继续通过 `jbroot()` 定位插件目录；rootless 按 `/var/jb` 安装前缀解析；rootful 使用系统根路径。\n- 与 PreferenceLoader 2.3.3-13 的导航修复配合：连接/断开蓝牙耳机时保持当前插件页，不再退回设置主界面。\n\n需 iOS 18 或更新版本，并安装本源内的 PreferenceLoader（2.3.3-13 或更新）。已在 iOS 18.4 / iPhone SE2 / roothide 真机安装验证。"
-        }
-      ]
-    },
-    {
-      "class": "DepictionStackView",
-      "tabname": "更新日志",
-      "views": [
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 16
-        },
-        {
-          "class": "DepictionLayerView",
-          "views": [
-            {
-              "class": "DepictionLabelView",
-              "text": "0.1.5",
-              "fontSize": 17,
-              "fontWeight": "bold",
-              "usePadding": false,
-              "alignment": 0
-            },
-            {
-              "class": "DepictionLabelView",
-              "text": "2026-12-13",
-              "fontSize": 15,
-              "fontWeight": "regular",
-              "textColor": "#8E8E93",
-              "usePadding": false,
-              "alignment": 2
-            }
-          ]
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 10
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "首次上架本源。补齐 rootful 与 rootless 产物线，插件目录改为按 scheme 解析；roothide 行为不变。已在 iOS 18.4 的 roothide 设备完成安装、根页入口、插件列表与面板进入验证。"
+          "markdown": "将插件收纳到设置首页账户下方的单一「插件」入口，无设置项。为 iOS 18 编写，请配合本源内的 PreferenceLoader 使用。"
         }
       ]
     }

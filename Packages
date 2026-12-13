@@ -902,12 +902,12 @@ Maintainer: Tune
 Installed-Size: 356
 Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0)
 Filename: rootful/SettingsNest_0.1.5_rootful_arm.deb
-Size: 20090
-MD5sum: 4ec5cdc85c34933430d08f51b913f820
-SHA1: b282a244ab58f78436f87499311a41b8aad2df69
-SHA256: b1e638f57757a2d89e62e45fa295998990521770c4fc9163b986926b3320cfa1
+Size: 19856
+MD5sum: 8dcada8fd89847cd2bf1764d8cd2cafa
+SHA1: 194ebdddb1152324d1568ef5ad9cfb6e84a369b9
+SHA256: 972dade7223bf7b696f2858440ae7e62add74e613c83eebe1e544a3bb168f42e
 Section: Tweaks
-Description: 把设置首页的插件收进账户下方的一个「插件」入口，首页保持简洁；为 iOS 18 编写，需配合 PreferenceLoader 2.3.3-13 或更新版本。
+Description: 将插件收纳到设置首页账户下方的单一「插件」入口，无设置项。为iOS18写的，请配合源内的Preferenceloader使用
 Author: Tune
 Name: SettingsNest
 Icon: https://tunezc.github.io/sileodepiction/com.tune.settingsnest/icon.png
@@ -2092,12 +2092,12 @@ Maintainer: Tune
 Installed-Size: 356
 Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0)
 Filename: rootless/SettingsNest_0.1.5_rootless_arm64.deb
-Size: 20144
-MD5sum: 1659f59f1a03e4932b66d055549667cf
-SHA1: 594baab833d7957a16d3e40eb9e7928295f71448
-SHA256: 19111a24fb93e73528d623075d88bbb747fb78632d71e3bff8515b23a35edf8b
+Size: 19926
+MD5sum: 4008836af068764c41d82723c69a1931
+SHA1: 2cdcb9c12303922d4b71b95fdf62b23f865dd418
+SHA256: 98bf77a082386613f66ece9157da3e892aaf26e3a5b8b4ec106758cf38b13682
 Section: Tweaks
-Description: 把设置首页的插件收进账户下方的一个「插件」入口，首页保持简洁；为 iOS 18 编写，需配合 PreferenceLoader 2.3.3-13 或更新版本。
+Description: 将插件收纳到设置首页账户下方的单一「插件」入口，无设置项。为iOS18写的，请配合源内的Preferenceloader使用
 Author: Tune
 Name: SettingsNest
 Icon: https://tunezc.github.io/sileodepiction/com.tune.settingsnest/icon.png
@@ -3434,12 +3434,12 @@ Maintainer: Tune
 Installed-Size: 164
 Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0)
 Filename: roothide/SettingsNest_0.1.5_roothide_arm64e.deb
-Size: 15940
-MD5sum: b648ef3c1d31b0e3c292d2d40c695d06
-SHA1: e66c5050f4dbb775b073c36bd422622193a89d49
-SHA256: 6233736b9f8d9bb465f95ff723e57ea7a019ef9121ca8c82ad96d9ff83c00f76
+Size: 15718
+MD5sum: e03f20367573b63451b23784e51b59ab
+SHA1: 6c6b22f473fc49f1b88deacc31ee9a997d706fef
+SHA256: 5342f12eab2c883f447fd7cad34602b5be5d4f04734754b0d4849a5bce9ee844
 Section: Tweaks
-Description: 把设置首页的插件收进账户下方的一个「插件」入口，首页保持简洁；为 iOS 18 编写，需配合 PreferenceLoader 2.3.3-13 或更新版本。
+Description: 将插件收纳到设置首页账户下方的单一「插件」入口，无设置项。为iOS18写的，请配合源内的Preferenceloader使用
 Author: Tune
 Name: SettingsNest
 Icon: https://tunezc.github.io/sileodepiction/com.tune.settingsnest/icon.png
