@@ -1,0 +1,142 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#0A84FF",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "这是 Tune 自行维护的 Sileo，基于 RootHide 版 Sileo 构建，保留 Sileo 的现代化界面、APT 源管理和安装体验，并加入一批面向日常使用的改进。\n\n**安装说明**\n\n- 适用于 iOS 15 及以上；请按越狱环境选择 rootful、rootless 或 RootHide 安装包。\n- 包标识为 `org.tune.sileo`，与官方 Sileo 冲突；安装后会替换官方 Sileo。\n- 完整的逐版本更新记录和与上游的差异见 GitHub。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub",
+          "action": "https://github.com/tunecc/Sileo-roothide",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "更新日志",
+          "action": "https://github.com/tunecc/Sileo-roothide/blob/main/CHANGELOG.md",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Releases",
+          "action": "https://github.com/tunecc/Sileo-roothide/releases",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **队列内转换**：兼容插件可在安装队列里直接转换，支持 WCRefine 这类包标识含大写字母的插件，无需另装转换器；升级插件时也会提供 RootHide 转换。\n- **下载与分享安装包**：在详情页或搜索结果列表长按即可下载原始 `.deb`，通过 iOS 分享面板保存或发送。\n- **跨软件源选择版本**：长按安装或修改按钮，查看已启用源中同一插件的版本并选择安装或下载。\n- **安装队列进度**：所有安装和卸载批次都会显示准备、下载、转换、安装或卸载、完成等阶段和进度。\n- **屏蔽更新**：可以永久屏蔽某个插件的更新，或只跳过当前版本；规则在重装 Sileo 后仍保留。\n- **描述翻译**：详情页支持整页翻译、仅译文和双语对照，并可选择长按描述时由 Sileo 还是外部插件处理。\n- **已安装文件树**：已安装文件以树状列表显示大小，可复制路径或在 Filza、Fila 中打开。\n- **软件源管理**：支持搜索、停用和导出源；超时和网站错误可分别设置自动停用，HTTP 522 也能指定按哪种方式处理。\n- **包大小与主题**：详情页显示安装包大小；新安装默认使用「系统」主题，跟随系统深浅色外观。\n- **更保守的隐私默认**：下载分析默认关闭，移除了后台 App 刷新提示；通知权限改为在设置页手动开启。"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "2.5.1-18",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-13",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 在搜索结果列表长按插件即可下载安装包；插件列表中的「获取」按钮改名为「安装」。\n- 安装和卸载队列在所有批次中显示当前阶段和进度。\n- 新安装默认使用「系统」主题，跟随系统浅色或深色外观。\n- 修复直接升级插件时绕过 RootHide 转换的问题。\n- 修复从搜索结果列表下载安装包时进度弹窗和分享面板被遮挡的问题。\n- 修复更新屏蔽规则在重装 Sileo 后丢失的问题。\n- 下载分析默认关闭，不再在启动时自动弹窗。\n- 移除后台 App 刷新提示弹窗，后台刷新功能保持不变。\n- 启动时不再请求通知权限，改为在设置页手动开启。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "2.5.1-16",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-09",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 在安装队列内转换兼容插件，支持 WCRefine 这类包标识含大写字母的插件，无需另装转换器。\n- 从插件详情页下载并分享原始 `.deb` 安装包。\n- 以树状列表查看已安装文件及大小，并可跳转到 Filza 或 Fila。\n- 按插件永久屏蔽更新或只跳过当前版本，并在「设置 → 已屏蔽更新」中管理规则。\n- 插件描述支持整页翻译、仅译文和双语对照，并使用系统翻译。\n- 长按详情页的安装或更改按钮，可选择版本、下载安装包或查看包信息。\n- 软件源支持搜索、停用和导出，并可对超时与网站错误分别设置自动停用和分组恢复。\n- 修复从搜索结果打开详情再返回时搜索状态丢失、切出应用后安装队列弹窗不恢复的问题。\n- 修复部分软件源返回 HTTP 522 时被错误归类的问题。\n- 修复软件源同时提供 RootHide 和 rootless 包时无法访问较新 rootless 版本的问题。\n- 修复网络失败导致 Markdown 描述页面卡住的问题。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    }
+  ]
+}
