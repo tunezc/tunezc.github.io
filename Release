@@ -7,16 +7,16 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Tune's repo
 Homepage: https://tunezc.github.io/
-Date: Mon, 14 Dec 2026 05:03:29 +0000
+Date: Mon, 14 Dec 2026 14:07:17 +0000
 MD5Sum:
- fabc650d94f0eee049607a6c17e959d4           146736 Packages
- 9886a7171fc99a4338ec121cfcefc6b2            35187 Packages.gz
- ca1017582cf4b6c4cb0ed6d1aac2bfee            23952 Packages.xz
- 703e540b5914e46d70a0965d6b802782            24544 Packages.bz2
- 24a85e86921c32231c67d854b85be916            29077 Packages.zst
+ 210d57f780592931ad960d1c0e30d5b2           148257 Packages
+ 28f2baefb6ea22e5d9c913eb8c65e0a3            35424 Packages.gz
+ d3d5d5f1001952685eccb8f16eb91e21            24136 Packages.xz
+ 6cebe5bd917c89473d8145f657a454a0            24768 Packages.bz2
+ e486f55dd97f61cf425cf1eba5e393aa            29299 Packages.zst
 SHA256:
- 53954323874d915b0754af02c2d50b68b0743906ebe7129dc75cded5a7751d01           146736 Packages
- c39b330394424b4ae8fd5d6545e089b4aaa614f38c81f13ff2d1d153f90b9233            35187 Packages.gz
- 16f54491f5a40ed115806bc2b918a6dbdc347dc03aec5474d1da842be81eaeb5            23952 Packages.xz
- 79063ab997d422fa4a8a8ad32e8177162f250779f87176b6b56711c67342290f            24544 Packages.bz2
- c1bdd8e664e10b42a4ad963ca810180e7e11536002bceda72fb244218656a9d5            29077 Packages.zst
+ f8976a10131c807ed20797acb4a20eb4785cef39d4e5303383cbdc1bc1ea3e6c           148257 Packages
+ 027f7e50ea837c5d6eb23e1d077a9a98a0167d75516f891ec3ed6f6442096bff            35424 Packages.gz
+ 4d3cd400f2d1d3c7758c7a2bde6811785ca437b62cf0b067429547f580341f4d            24136 Packages.xz
+ 8c52c9c8d84055fe087d82ec13f0214761d506e5eb61d49e5ae32b19c9d41daa            24768 Packages.bz2
+ 724d8bf189bde06fc9c3efc1bce6b35b640358db3fb4cb7a5ae71cb5e62596db            29299 Packages.zst

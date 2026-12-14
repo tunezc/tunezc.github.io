@@ -27,6 +27,47 @@
           "views": [
             {
               "class": "DepictionLabelView",
+              "text": "1.1.5",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-14",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 点击面板头部名称直接复制当前显示名称，并在名称位置短暂显示“已复制”\n- 重命名入口改为名称右侧的编辑（铅笔）图标\n- 头部编辑 / 复制图标尺寸调整：复制图标缩小至约 11×13pt，编辑图标适配 19pt 名称字号放大至约 13×14pt，点击热区保持 22×22pt"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
               "text": "1.1.4",
               "fontSize": 17,
               "fontWeight": "bold",

@@ -1568,6 +1568,24 @@ Author: tune
 Name: AppData
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
 
+Package: com.tune.appdata
+Version: 1.1.5
+Architecture: iphoneos-arm64
+Maintainer: tune
+Installed-Size: 532
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, cn.zqbb.appdata, netskao.appdata-rootless, xyz.cypwn.appdata, com.iosdump.appdata
+Filename: rootless/com.tune.appdata_1.1.5_iphoneos-arm64.deb
+Size: 105034
+MD5sum: 5ed702403857b9c7f7242b26db8fb59d
+SHA1: 92ac30ce7befc3b48161bca714f645a46715ed7c
+SHA256: 21ec75a8d49b222f5e07cc9d174925cc4d24966799f4d263a807eba5082ef5ec
+Section: Tweaks
+Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 App 无需输入密码，体积仅有两百多 KB。
+Author: tune
+Name: AppData
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
+
 Package: com.tune.autokiller
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -2907,6 +2925,24 @@ Size: 62380
 MD5sum: a8e95b18fd555ddb62010c0f20ac67ca
 SHA1: eed7f27a3685bf896318c031a32bc940263deb49
 SHA256: 5d39e535009e6ebc659ab24efb1189b426812e07bef68a59de4ea5c6b0529a09
+Section: Tweaks
+Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 App 无需输入密码，体积仅有两百多 KB。
+Author: tune
+Name: AppData
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
+
+Package: com.tune.appdata
+Version: 1.1.5
+Architecture: iphoneos-arm64e
+Maintainer: tune
+Installed-Size: 260
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, cn.zqbb.appdata, netskao.appdata-rootless, xyz.cypwn.appdata, com.iosdump.appdata
+Filename: roothide/com.tune.appdata_1.1.5_iphoneos-arm64e.deb
+Size: 62656
+MD5sum: b121fa6d810ad302f8e402c2ef03ae5e
+SHA1: b1dbbbe7edd9b111717a203c19e21c50d4f325ff
+SHA256: 15a7cfa876acd237f4f939f29937bf438590aba9287df63aee66d6809d3c26d0
 Section: Tweaks
 Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 App 无需输入密码，体积仅有两百多 KB。
 Author: tune
