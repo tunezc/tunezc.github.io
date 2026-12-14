@@ -1550,6 +1550,24 @@ Name: 12306-NoSplash
 Icon: https://tunezc.github.io/sileodepiction/com.local.12306nosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.local.12306nosplash/js.json
 
+Package: com.tune.appdata
+Version: 1.1.4
+Architecture: iphoneos-arm64
+Maintainer: tune
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, cn.zqbb.appdata, netskao.appdata-rootless, xyz.cypwn.appdata, com.iosdump.appdata
+Filename: rootless/com.tune.appdata_1.1.4_iphoneos-arm64.deb
+Size: 104132
+MD5sum: 2e1f9d9a07d7b8d004c9117c12f8f16e
+SHA1: 457359ea949eb2ae50266bbd3d42f455eb41a4b8
+SHA256: ae5cd63cdb3f78a2327d8948c670f8ff5a6cca08417e95219bf5c18337025bc2
+Section: Tweaks
+Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 App 无需输入密码，体积仅有两百多 KB。
+Author: tune
+Name: AppData
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
+
 Package: com.tune.autokiller
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -2876,6 +2894,24 @@ Author: fiore & p2kdev & SINI
 Name: CCBorder(roothide)
 Icon: https://tunezc.github.io/sileodepiction/com.sini921.ccborder/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.sini921.ccborder/js.json
+
+Package: com.tune.appdata
+Version: 1.1.4
+Architecture: iphoneos-arm64e
+Maintainer: tune
+Installed-Size: 244
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, cn.zqbb.appdata, netskao.appdata-rootless, xyz.cypwn.appdata, com.iosdump.appdata
+Filename: roothide/com.tune.appdata_1.1.4_iphoneos-arm64e.deb
+Size: 62380
+MD5sum: a8e95b18fd555ddb62010c0f20ac67ca
+SHA1: eed7f27a3685bf896318c031a32bc940263deb49
+SHA256: 5d39e535009e6ebc659ab24efb1189b426812e07bef68a59de4ea5c6b0529a09
+Section: Tweaks
+Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 App 无需输入密码，体积仅有两百多 KB。
+Author: tune
+Name: AppData
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
 
 Package: com.tune.autokiller
 Version: 1.0.0

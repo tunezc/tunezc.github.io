@@ -1,0 +1,58 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#5856d6",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "小而美的 AppData：从主屏幕图标上滑即可查看并管理 App 数据，不堆砌功能，专注好用的几件事。\n\n- **文件可用 Filza、Fila 打开**：容器路径一键复制，支持在 Filza / Fila 中查看 Bundle、Data 与 App Group 目录。\n- **降级 App 无需输入密码**：已购 App 走系统购买流程选择历史版本，不必为降级再输入 Apple ID 密码。\n- **体积仅有两百多 KB**：安装包精简，不依赖额外大型组件。\n\n其他常用操作同样齐备：应用信息与数据大小、清除缓存 / 数据、重置权限、卸载保留数据、角标管理，以及 App Store 版本历史与指定版本安装。"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.1.4",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-13",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 面板密度与高度对齐参考包，非首分区头间距收紧为 16pt\n- 操作反馈改为行内显示，移除底部 toast\n- 版本列表改用系统弹窗，点选版本直接安装，打开 App Store 后自动收起面板\n- 锁屏时自动关闭面板\n- 构建瘦身：发布构建启用 `-Oz` 与隐藏符号导出，roothide 仅构建 arm64e"
+        }
+      ]
+    }
+  ]
+}
