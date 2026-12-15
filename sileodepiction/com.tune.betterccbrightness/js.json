@@ -27,6 +27,170 @@
           "views": [
             {
               "class": "DepictionLabelView",
+              "text": "1.0.7",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-15",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "切换 Auto-Lock 时记住并还原用户原来的锁屏时间：\n\n- 在亮度展开面板关闭 Auto-Lock 时记住关闭前的锁屏时间，重新开启时还原为该时间（如 1、2、3、5 分钟），不再落到默认的 30 秒。\n- 收起并重新展开亮度面板后仍能还原；respring 后无记忆时回退为 2 分钟。\n- 记忆保存在静态内存槽中，不调用关联对象 API、不新增导入，资源开销极小。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.6",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-15",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "将 Auto-Lock 重新开启时的默认锁屏时间从 30 秒调整为 2 分钟：\n\n- 关闭 Auto-Lock 后再重新开启，锁屏时间写入 120 秒（2 分钟）。\n- 不改变自动亮度、降低白点值、滑块与初始状态等既有行为。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.5",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-15",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "修复亮度展开面板左侧「降低白点值」滑块背景问题：\n\n- 修复左侧 Reduce White Point 垂直滑块未填充轨道区域背景明显比 Night Shift 与亮度滑块更深的问题，现与其它滑块保持一致。\n- 修复进入亮度展开面板时该区域「闪一下」的明暗过渡，从第一帧起背景显示正常。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.4",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-14",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "修复首次进入亮度展开面板时三个按钮不显示初始状态：\n\n- 修复 iOS 18 上首次展开亮度面板时，自动锁定、自动亮度、降低白点值三个按钮不显示当前状态（副标题、启用/禁用与图标状态）的问题。\n- 无需点击任意按钮或重新进入页面，进入面板即可显示正确状态。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
               "text": "1.0.3",
               "fontSize": 17,
               "fontWeight": "bold",

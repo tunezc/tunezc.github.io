@@ -3043,6 +3043,24 @@ Author: level3tjg
 Name: BetterCCBrightness
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.betterccbrightness/js.json
 
+Package: com.tune.betterccbrightness
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: Local Build
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 18.0)
+Conflicts: com.level3tjg.betterccbrightness
+Replaces: com.level3tjg.betterccbrightness
+Filename: roothide/com.tune.betterccbrightness_1.0.7_iphoneos-arm64e.deb
+Size: 26828
+MD5sum: 11a6a721fa945353d6cc0bce92992e74
+SHA1: dd2d5d2d761af0552bf59522b61b5f74a03f0b88
+SHA256: 7253efff2638039da2abc48165a99d78dc4e7f5cdc728bf3c433d842972fe819
+Section: Tweaks
+Description: 适配 iOS 18，在控制中心展开亮度面板即可切换自动亮度、自动锁定并调节降低白点值的强度。
+Author: level3tjg
+Name: BetterCCBrightness
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.betterccbrightness/js.json
+
 Package: com.tune.chaoxinglaunchadblock
 Version: 0.0.2
 Architecture: iphoneos-arm64e
