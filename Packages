@@ -913,6 +913,26 @@ Name: Pinyin Contacts
 Icon: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/js.json
 
+Package: com.tune.preferenceloader
+Version: 2.3.3-14
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 468
+Depends: mobilesubstrate, firmware (>= 18.0)
+Conflicts: preferenceloader, preferenceloader-legacy
+Replaces: preferenceloader, preferenceloader-legacy
+Provides: preferenceloader
+Filename: rootful/PreferenceLoader_2.3.3-14_rootful_arm.deb
+Size: 50654
+MD5sum: 6416a41eb17506294989a190c4963dc7
+SHA1: 02bf7fad18b8b7f170b23d810efdf7a68b6682aa
+SHA256: 167a9b9629e56a56ea151865887fba4a5c415cb1bf0848e3957e129f7a9c59f7
+Section: Tweaks
+Description: 为 iOS 18 设置提供插件入口的 PreferenceLoader 分支：设置根页首屏显示「插件」入口并保持，修复蓝牙配件刷新与设置导航，替代原版 PreferenceLoader。
+Author: Dustin Howett <dustin@howett.net>
+Name: PreferenceLoader
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.preferenceloader/js.json
+
 Package: com.tune.settingsnest
 Version: 0.1.5
 Architecture: iphoneos-arm
@@ -2198,6 +2218,26 @@ Author: Tune
 Name: Pinyin Contacts
 Icon: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/js.json
+
+Package: com.tune.preferenceloader
+Version: 2.3.3-14
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 468
+Depends: mobilesubstrate, firmware (>= 18.0)
+Conflicts: preferenceloader, preferenceloader-legacy
+Replaces: preferenceloader, preferenceloader-legacy
+Provides: preferenceloader
+Filename: rootless/PreferenceLoader_2.3.3-14_rootless_arm64.deb
+Size: 50006
+MD5sum: e9b9dca23177e21d3d2096bcf6355ada
+SHA1: 49b6631c37416148d8a1f34e62c57e52315abd1c
+SHA256: 7baa94ff1ed6c5df85c3b336db09dbbc0e89bc8100c0496c922dd1dcb6103cf6
+Section: Tweaks
+Description: 为 iOS 18 设置提供插件入口的 PreferenceLoader 分支：设置根页首屏显示「插件」入口并保持，修复蓝牙配件刷新与设置导航，替代原版 PreferenceLoader。
+Author: Dustin Howett <dustin@howett.net>
+Name: PreferenceLoader
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.preferenceloader/js.json
 
 Package: com.tune.settingsnest
 Version: 0.1.5
@@ -3633,6 +3673,26 @@ Author: Tune
 Name: Pinyin Contacts
 Icon: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.pinyincontacts/js.json
+
+Package: com.tune.preferenceloader
+Version: 2.3.3-14
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 212
+Depends: mobilesubstrate, firmware (>= 18.0)
+Conflicts: preferenceloader, preferenceloader-legacy
+Replaces: preferenceloader, preferenceloader-legacy
+Provides: preferenceloader
+Filename: roothide/PreferenceLoader_2.3.3-14_roothide_arm64e.deb
+Size: 33256
+MD5sum: 830857693801b536022ae0566e60ecaa
+SHA1: c6bfb813faa748a62a609aa0e04c14e716bbb3e6
+SHA256: 9d9a3cb74562be93da9a634a2407f4df90150f2c7d34cf5fa8aad7cfc00af03c
+Section: Tweaks
+Description: 为 iOS 18 设置提供插件入口的 PreferenceLoader 分支：设置根页首屏显示「插件」入口并保持，修复蓝牙配件刷新与设置导航，替代原版 PreferenceLoader。
+Author: Dustin Howett <dustin@howett.net>
+Name: PreferenceLoader
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.preferenceloader/js.json
 
 Package: com.tune.quickccdismiss
 Version: 1.1

@@ -1,0 +1,58 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#0a84ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为 iOS 18 设置提供插件入口的 PreferenceLoader 分支，替代原版 PreferenceLoader，现有插件与 SettingsNest 无需改动。\n\n- 设置根页首屏即显示「插件」入口，并在停留、滚动、返回与重新进入时保持。\n- 连接或断开蓝牙耳机时保持已打开的插件页面，不再跳回设置根页。\n- 修复插件面板内页面返回时的替代页/白屏与转场动画问题。\n- 使用稳定的注入分区 identity，避免蓝牙配件分组重复或移动。\n\n要求 iOS 18 及以上，支持 rootful / rootless / roothide。"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "2.3.3-14",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-15",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "修复设置根页「插件」入口首屏延迟：\n\n- 在 dylib 加载阶段安装根列表观察器，并在 SwiftUI 首次求值前同步预热缓存快照，使「插件」入口随首屏内容一起出现。\n- 入口出现后在停留、滚动、进入插件列表返回及重新打开设置时保持可见。\n- 补充一次性降级原因日志；模型、ABI 或注入 section 不可用时保持根页原状。\n- 包含 2.3.3-13 的蓝牙配件刷新保持页面与 iOS 18 设置导航修复。"
+        }
+      ]
+    }
+  ]
+}
