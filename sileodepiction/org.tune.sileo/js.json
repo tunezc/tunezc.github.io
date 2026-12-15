@@ -66,6 +66,47 @@
           "views": [
             {
               "class": "DepictionLabelView",
+              "text": "2.5.1-22",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-15",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 长按菜单中的「屏蔽更新」改为在长按菜单内展开两选项子面板，选择「永久屏蔽」或「屏蔽此版本」；不再弹出底部系统操作表。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
               "text": "2.5.1-21",
               "fontSize": 17,
               "fontWeight": "bold",
