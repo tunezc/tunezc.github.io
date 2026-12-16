@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "这是面向 iOS 18 的 Atria 修改版，主要改动如下：\n\n- 修复 iOS 18.4 上动态布局对象不响应 `layoutConfiguration` 导致的 SpringBoard 崩溃\n- 修复重载桌面后图标分页和固定位置丢失\n- 修复自定义主屏布局导致 App 资源库搜索框过宽、无法搜索的问题\n- 适配 iOS 18.4 主屏布局编辑，移除 Alderis 取色器依赖\n- 设置页与桌面编辑器支持简体中文 / 英文切换，并精简设置首页布局\n- 提供 rootful、rootless、roothide 三线原生构建安装包\n\n已在 iOS 18.4 RootHide 环境验证。"
+          "markdown": "这是面向 iOS 18 的 Atria 修改版，主要改动如下：\n\n- 修复 iOS 18.4 上动态布局对象不响应 `layoutConfiguration` 导致的 SpringBoard 崩溃\n- 修复重载桌面后图标分页和固定位置丢失\n- 修复自定义主屏布局导致 App 资源库搜索框过宽、无法搜索的问题\n- 适配 iOS 18.4 主屏布局编辑，移除 Alderis 取色器依赖\n- 设置页与桌面编辑器支持简体中文 / 英文切换，并精简设置首页布局"
         }
       ]
     },
