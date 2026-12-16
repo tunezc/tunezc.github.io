@@ -357,6 +357,26 @@ Name: 12306-NoSplash
 Icon: https://tunezc.github.io/sileodepiction/com.local.12306nosplash/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.local.12306nosplash/js.json
 
+Package: com.tune.atria
+Version: 1.4.3
+Architecture: iphoneos-arm
+Maintainer: ren7995 & Tune
+Installed-Size: 820
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro, me.lau.atria
+Replaces: me.lau.atria
+Filename: rootful/Atria_1.4.3_rootful_arm.deb
+Size: 143252
+MD5sum: 560ac94f25ae60eafa429e263ffb37bd
+SHA1: 96dc8e12fe1308ebad4e95287957215edfa7c44c
+SHA256: a498ffdaab9bf3c679b4fcd8a4a97a70bd7399569836d2d1edad3dc1d105dc0c
+Section: Tweaks
+Description: 自定义主屏幕图标大小和行列数。修复 iOS 18.4 上重载桌面后图标分页和位置丢失，以及 App 资源库搜索框过宽、无法搜索的问题。
+Author: ren7995
+Name: Atria
+Icon: https://tunezc.github.io/sileodepiction/com.tune.atria/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.atria/js.json
+
 Package: com.tune.autokiller
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -1668,6 +1688,26 @@ Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 Ap
 Author: tune
 Name: AppData
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
+
+Package: com.tune.atria
+Version: 1.4.3
+Architecture: iphoneos-arm64
+Maintainer: ren7995 & Tune
+Installed-Size: 820
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro, me.lau.atria
+Replaces: me.lau.atria
+Filename: rootless/Atria_1.4.3_rootless_arm64.deb
+Size: 143028
+MD5sum: 8b4fc669f1c5fd14191279fdc870a25d
+SHA1: 6d7ea442ffe8374b7be80d351322a948b60f66c1
+SHA256: 1c60ff5792b7768ad057ba68337779271ca17476ca880096ca640b057e7bd8b1
+Section: Tweaks
+Description: 自定义主屏幕图标大小和行列数。修复 iOS 18.4 上重载桌面后图标分页和位置丢失，以及 App 资源库搜索框过宽、无法搜索的问题。
+Author: ren7995
+Name: Atria
+Icon: https://tunezc.github.io/sileodepiction/com.tune.atria/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.atria/js.json
 
 Package: com.tune.autokiller
 Version: 1.0.0
@@ -3114,6 +3154,26 @@ Description: 小而美的 AppData：文件可用 Filza、Fila 打开，降级 Ap
 Author: tune
 Name: AppData
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.appdata/js.json
+
+Package: com.tune.atria
+Version: 1.4.3
+Architecture: iphoneos-arm64e
+Maintainer: ren7995 & Tune
+Installed-Size: 484
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro, me.lau.atria
+Replaces: me.lau.atria
+Filename: roothide/Atria_1.4.3_roothide_arm64e.deb
+Size: 119100
+MD5sum: 58fae30f527cea497c0e10af11864b3d
+SHA1: 24090cdc25f7a36ac001cb54b08ab34aeac8643f
+SHA256: d324e4bea985f02a604a35541f8bb1eeddfacfa327842f845af4987d568be5d7
+Section: Tweaks
+Description: 自定义主屏幕图标大小和行列数。修复 iOS 18.4 上重载桌面后图标分页和位置丢失，以及 App 资源库搜索框过宽、无法搜索的问题。
+Author: ren7995
+Name: Atria
+Icon: https://tunezc.github.io/sileodepiction/com.tune.atria/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.atria/js.json
 
 Package: com.tune.autokiller
 Version: 1.0.0
