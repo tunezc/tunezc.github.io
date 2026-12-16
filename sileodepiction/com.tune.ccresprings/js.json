@@ -1,0 +1,58 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#0a84ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "CCRespring 是面向 iOS 18（roothide 环境）的控制中心注销模块。添加控制中心磁贴后，点击可快速注销，长按可打开完整操作菜单。\n\n支持 6 项操作：\n\n- 注销（Respring）\n- 重启（Reboot）\n- 关机（Shutdown）\n- 安全模式（SafeMode）\n- 软重启设备（LDRestart）\n- 重启用户空间（RebootUserspace）\n\n所有操作均带二次确认。插件已针对 iOS 18.4 重写，改为进程内调用系统框架，并通过 root helper 处理依赖 launchd 权限的操作，修复了原版在 iOS 18 上点击、长按均无反应的问题。需要安装 CCSupport。"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "2.0.1-1",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-17",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "适配 iOS 18.4，重写控制中心注销模块：\n\n- 修复原版依赖外部命令以及相容器沙盒限制导致点击、长按均无反应的问题\n- 恢复长按菜单全部 6 项操作：注销、重启、关机、安全模式、软重启设备、重启用户空间\n- 软重启设备改用自研 launchd XPC helper，同时覆盖 system 域与 user/501 域的运行服务，并保护 Wi-Fi 驱动等关键 IOUserServer 服务，避免触发内核 panic\n- 所有操作执行前均弹出确认提示；需要特权操作由 root LaunchDaemon helper 处理"
+        }
+      ]
+    }
+  ]
+}
