@@ -3245,6 +3245,22 @@ Author: level3tjg
 Name: BetterCCBrightness
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.betterccbrightness/js.json
 
+Package: com.tune.ccresprings
+Version: 2.0.1-1
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 164
+Depends: com.opa334.ccsupport
+Filename: roothide/CCRespring_2.0.1-1_roothide_arm64e.deb
+Size: 23752
+MD5sum: 0221eaff475ea385223f21a22aa6e647
+SHA1: 46f8b932ccbfb058304ce97a7ed1fea7c28689ef
+SHA256: f2cc42796e66d898e5493f3d001c6cf69504e01036f895d5389de7b5eeb2343a
+Section: 控制中心
+Description: 适配iOS18不，控制中心注销模块
+Author: Mr.Zhang
+Name: CCRespring 注销模块 iOS18
+
 Package: com.tune.chaoxinglaunchadblock
 Version: 0.0.2
 Architecture: iphoneos-arm64e
