@@ -66,6 +66,47 @@
           "views": [
             {
               "class": "DepictionLabelView",
+              "text": "2.5.1-23",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-17",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 软件源刷新改为按进度判断卡住的源：缓慢但持续下载的源不会被误判超时，停滞的源会让出并发槽位并自动重试其余源。\n- 仅 404/410 等明确失效的地址会累计触发自动禁用；429 限流、5xx 服务端错误、源内容损坏和 CDN 不一致不再被误判为永久失效，离线状态也不记为源失败。\n- 修复软件源 Release 与 Packages 摘要不一致或 Packages 无法解压时清空本地软件包列表并删除缓存的问题，现在保留原有缓存并报告原因。\n- 修复网络请求无响应时被错误记为 HTTP 522 的问题，真实 HTTP 522 仍按原方式处理。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
               "text": "2.5.1-22",
               "fontSize": 17,
               "fontWeight": "bold",
