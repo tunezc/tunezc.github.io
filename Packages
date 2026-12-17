@@ -3930,6 +3930,23 @@ Name: ShihuoSkipla
 Icon: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.shihuoskipla/js.json
 
+Package: com.tune.stayputmodernfix
+Version: 0.1.2
+Architecture: iphoneos-arm64e
+Maintainer: tune
+Installed-Size: 92
+Depends: mobilesubstrate, firmware (>= 15.0), com.tsangbaby.stayput (>= 0.2.1)
+Filename: roothide/StayPutFix_0.1.2_roothide_arm64e.deb
+Size: 13348
+MD5sum: c778e9a6ab3a4db929fa4df99f4ad322
+SHA1: 78c18dc224b8011045670f5694578dd98a969ca6
+SHA256: 0a3c405ba9e267633aa60dc3f49294daa67be47a0090075563db94993bb9f1e3
+Section: Tweaks
+Description: StayPut 0.2.1 的原生 roothide 现代 App Store 更新屏蔽补丁：iOS 18.4 过滤 App Store 更新列表与 appstored 后台更新，iOS 17 兼容三参查询入口（iOS 17 仅静态验证）。
+Author: tune
+Name: StayPut Fix
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.stayputmodernfix/js.json
+
 Package: com.tune.swiftgramcrack
 Version: 1.0.1
 Architecture: iphoneos-arm64e

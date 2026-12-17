@@ -1,0 +1,58 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "",
+  "tintColor": "#0a84ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "StayPut Fix 是 StayPut 0.2.1 的原生 roothide 现代 App Store 更新屏蔽补丁，不修改 StayPut 本体、配置格式或管理入口。\n\n- **App Store 更新列表**：同时适配 iOS 18 四参与 iOS 17 三参 `ASDAppQueryExecutor` 查询入口，按 StayPut 的 `blocked` 列表过滤更新结果。\n- **后台自动更新**：注入 appstored，过滤 `LibraryService` 更新查询回复、`UpdatesManager` 系列入口与更新任务，并拦截被屏蔽 App 的 external version。\n- **类型安全**：按 `method_getTypeEncoding` 区分对象/标量返回，配置关闭或方法缺失时保持原行为。\n- **状态与回滚**：AppStore/appstored 分进程记录状态；安装/卸载脚本按运行状态重启相关进程并清理状态文件。\n\n要求 StayPut 0.2.1 及以上。已在 iOS 18.4 实机验证；iOS 17 仅完成静态兼容验证，尚未实机验证。"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "0.1.2",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-17",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**修复**\n- 兼容 iOS 17 更新列表入口：新增三参 `executeUpdatesQueryWithPredicateReloadingFromServer:onPairedDevice:withResultHandler:` hook；iOS 18 保留四参 hook（iOS 17 仅静态验证）。\n- 新增 appstored 现代后台更新拦截：过滤更新查询回复、更新管理入口与任务，并拦截被屏蔽 App 的外部版本。\n\n**安全与兼容**\n- 按 `method_getTypeEncoding` 分派对象/标量 hook，避免 appstored 崩溃循环；类/方法缺失或配置关闭时 no-op。\n- 安装/卸载脚本按运行状态重启 AppStore/appstored，并清理 AppStore/appstored 状态 plist。\n\n**验证**\n- iOS 18.4 实机：更新列表隐藏、appstored 拦截命中、配置 A/B/A、90 秒健康门与卸载回滚通过。\n- iOS 17：仅完成静态兼容验证（三参 selector 与产物字符串），未接入 iOS 17 设备实机验证。"
+        }
+      ]
+    }
+  ]
+}
