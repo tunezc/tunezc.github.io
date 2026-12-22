@@ -2560,6 +2560,28 @@ Sileodepiction: https://raw.githubusercontent.com/tunecc/TweakLang/main/depictio
 Icon: https://tunezc.github.io/sileodepiction/com.tune.tweaklang/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.tweaklang/js.json
 
+Package: com.tune.tweaklang
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 452
+Depends: mobilesubstrate, preferenceloader
+Filename: rootless/TweakLang_1.2.0_rootless_arm64.deb
+Size: 59184
+MD5sum: 81b837216e1157b894d6226432b6c598
+SHA1: 44c188fe95bc4b151a6262bfffc73d3609958927
+SHA256: 8d72c9de38df8732f9a5954ba2bdb0b9d9e0b5ee4474aaa8354e5cae63d5b49c
+Section: Tweaks
+Homepage: https://github.com/tunecc/TweakLang
+Description: 为单个越狱插件偏好设置页面自定义显示语言
+ Customize the display language of individual jailbreak tweak preference panes in Settings.
+Author: Tune
+Icon: https://raw.githubusercontent.com/tunecc/TweakLang/main/tweaklang.png
+Name: TweakLang
+Sileodepiction: https://raw.githubusercontent.com/tunecc/TweakLang/main/depictions/sileo.json
+Icon: https://tunezc.github.io/sileodepiction/com.tune.tweaklang/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.tweaklang/js.json
+
 Package: com.tune.virpulseunlock
 Version: 0.1.1
 Architecture: iphoneos-arm64
@@ -4205,6 +4227,28 @@ Size: 58928
 MD5sum: bc4742406a80a90ae20b8ceac8e150b6
 SHA1: 47f7347415d132471c1b233c9de39fde74505c2c
 SHA256: 7cd94d2735379be2b5d6b724c43c6f2422cbec498235bfbb9c06f0ada29335f7
+Section: Tweaks
+Homepage: https://github.com/tunecc/TweakLang
+Description: 为单个越狱插件偏好设置页面自定义显示语言
+ Customize the display language of individual jailbreak tweak preference panes in Settings.
+Author: Tune
+Icon: https://raw.githubusercontent.com/tunecc/TweakLang/main/tweaklang.png
+Name: TweakLang
+Sileodepiction: https://raw.githubusercontent.com/tunecc/TweakLang/main/depictions/sileo.json
+Icon: https://tunezc.github.io/sileodepiction/com.tune.tweaklang/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.tweaklang/js.json
+
+Package: com.tune.tweaklang
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 452
+Depends: mobilesubstrate, preferenceloader
+Filename: roothide/TweakLang_1.2.0_roothide_arm64e.deb
+Size: 59102
+MD5sum: 526dfb8ce1f95d485bb1141ff297fe31
+SHA1: 259f686df1b265659a7b184b796a40361ace4e18
+SHA256: a80ac62c6874209cf7288f502bda63deecd43e445bd421fd0853afb4f08dd0f0
 Section: Tweaks
 Homepage: https://github.com/tunecc/TweakLang
 Description: 为单个越狱插件偏好设置页面自定义显示语言

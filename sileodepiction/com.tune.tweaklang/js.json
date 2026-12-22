@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "TweakLang 用于为 iPhone **设置.app** 中的越狱插件设置页单独指定显示语言。它不会修改系统全局语言，也不会改变普通 App 本体界面，只处理 PreferenceBundle 等越狱插件偏好面板的本地化读取。\n\n插件会扫描已安装的 tweak 设置面板，为每个面板保存独立语言覆盖值，并通过运行时拦截 NSBundle 本地化资源读取来选择对应的 .lproj/.strings 资源。你可以让某个插件跟随系统，也可以为它指定已存在的语言包。\n\n适用对象是使用标准 .lproj/.strings 或 NSBundle 本地化流程的插件设置页。若目标插件文字硬编码、没有语言包，或使用非常规字符串读取方式，则可能无法切换。\n\nTweakLang 自带设置面板，支持中英文界面，卸载时会清理偏好文件。"
+          "markdown": "TweakLang 用于为 iPhone **设置.app** 中的越狱插件设置页单独指定显示语言。它不会修改系统全局语言，也不会改变普通 App 本体界面，只处理 PreferenceBundle 等越狱插件偏好面板的本地化读取。\n\n插件会扫描已安装的 tweak 设置面板，为每个面板保存独立语言覆盖值，并通过运行时拦截 NSBundle 本地化资源读取来选择对应的 .lproj/.strings 资源。你可以让某个插件跟随系统，也可以为它指定已存在的语言包。\n\n适用对象是使用标准 .lproj/.strings 或 NSBundle 本地化流程的插件设置页。若目标插件文字硬编码、没有语言包，或使用非常规字符串读取方式，则可能无法切换。\n\nTweakLang 自身的设置页也作为普通条目出现在「已安装的插件」列表中，可与其它插件一样切换界面语言；卸载时会清理偏好文件。"
         },
         {
           "class": "DepictionScreenshotsView",
@@ -53,6 +53,47 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.2.0",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-22",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "设置页右上角的“Lang”按钮与独立界面语言弹窗已移除，TweakLang 自身改为「已安装的插件」列表中的普通条目，与其它插件共用同一套语言选择页；旧 ui_language 会一次性迁移到 lang_TweakLangPrefs。\n\n- 新增打开插件文件夹时优先 Filza，失败后自动回退 Fila，文案改为通用文件管理器表述。\n- 修复 iOS 18 切换语言后需要杀掉设置.app 才能生效的问题：返回并重新进入插件设置页即按新语言重建。\n- 清理已无入口的界面语言按钮与弹窗文案。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
         },
         {
           "class": "DepictionLayerView",
