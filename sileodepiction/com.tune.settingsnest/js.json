@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "将插件收纳到设置首页账户下方的单一「插件」入口，无设置项。为 iOS 18 编写，请配合本源内的 PreferenceLoader 使用。"
+          "markdown": "将插件收纳到设置首页账户下方的单一「Tweaks」入口，无设置项。支持 prefs:root=Tweaks 深链。为 iOS 18 编写，请配合本源内的 PreferenceLoader 使用。"
         }
       ]
     },
@@ -21,6 +21,51 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "0.2.2",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-23",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "界面与安装包显示名改为「Tweaks」，包标识仍为 com.tune.settingsnest，可从 0.1.5 直接覆盖升级：\n\n- 根页入口、列表标题、搜索占位、空状态与统计文案统一为「Tweaks」/「条目」，入口 identity 为 PLTweak:Tweaks。\n- 配合 PreferenceLoader 2.3.3-17 支持 prefs:root=Tweaks 深链：冷启动与设置已运行时都直接打开 Tweaks 列表，冷启动时列表不再为空。\n- 根列表快照复用时先校验 Tweaks 行仍在账户卡片下方，缺少或错位时重新调整。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
         },
         {
           "class": "DepictionLayerView",
