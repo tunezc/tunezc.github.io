@@ -580,13 +580,13 @@ Package: com.tune.loonenhance
 Version: 0.2.0
 Architecture: iphoneos-arm
 Maintainer: Tune
-Installed-Size: 76
+Installed-Size: 172
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: rootful/LoonEnhance_0.2.0_rootful_arm.deb
-Size: 9746
-MD5sum: d5016eda7bfe6c9e3d36fc01e319343d
-SHA1: 3a519215db4a549272c019224adfca2dcb55646f
-SHA256: 7cb35dcc4844bb3806703c3b7037ec30590da426bb87ee154183d9476aad4859
+Size: 13220
+MD5sum: a90400fef18f01135b39153b63eebe88
+SHA1: 8d29398a80c61b160dc2edb49c6974d9b267d3ae
+SHA256: ababb24b7d69b1d5aff01c8f5764a99bd071c72fa9fe597ad23993f04c223525
 Section: Tweaks
 Description: Loon 策略页增强：保持策略组展开状态，展开分组标题吸顶并支持点击折叠，点击节点右侧延迟区域直接测速；适用于 Loon 3.5.5。
 Author: Tune
@@ -2070,13 +2070,13 @@ Package: com.tune.loonenhance
 Version: 0.2.0
 Architecture: iphoneos-arm64
 Maintainer: Tune
-Installed-Size: 76
+Installed-Size: 172
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: rootless/LoonEnhance_0.2.0_rootless_arm64.deb
-Size: 9824
-MD5sum: e80195294a8dc370c94412ea44f73989
-SHA1: 3e06a1d4079ad1e961186e58a08e06c735982ffe
-SHA256: e1b065f79b925b0bdd2e75934c956789964e0ad8f02d930c72430e9205971aef
+Size: 13286
+MD5sum: 84b96d6ad3563a2ba17050beedc340dc
+SHA1: 36a4e8045c330f95d1c48104984f9d6b80aad1ca
+SHA256: 84a016dc46f58bce2492de9e322596628d607c3fb38a77bae5dd1bdfbb52e052
 Section: Tweaks
 Description: Loon 策略页增强：保持策略组展开状态，展开分组标题吸顶并支持点击折叠，点击节点右侧延迟区域直接测速；适用于 Loon 3.5.5。
 Author: Tune
@@ -3736,10 +3736,10 @@ Maintainer: Tune
 Installed-Size: 76
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: roothide/LoonEnhance_0.2.0_roothide_arm64e.deb
-Size: 9778
-MD5sum: 161c81036c8bd24cde2343db4d4bc78b
-SHA1: c67e4ebb8aac962a6e6049e8ea7070258765cefb
-SHA256: 7201727ce0361038adaa42459000455c09ed0ca6cb5d3cc9720a78ba4bb24624
+Size: 10054
+MD5sum: 60784ebf93d23729c085b3495b0edbb1
+SHA1: 242995cc2fd324707ef8fb0802d9ec61a618fc32
+SHA256: c9ef1addb121e271afeb289eb9e998ac09708d53b6101f6d4f7986add4394c00
 Section: Tweaks
 Description: Loon 策略页增强：保持策略组展开状态，展开分组标题吸顶并支持点击折叠，点击节点右侧延迟区域直接测速；适用于 Loon 3.5.5。
 Author: Tune
