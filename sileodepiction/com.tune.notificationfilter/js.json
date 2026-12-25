@@ -63,6 +63,47 @@
           "views": [
             {
               "class": "DepictionLabelView",
+              "text": "1.4.2",
+              "fontSize": 17,
+              "fontWeight": "bold",
+              "usePadding": false,
+              "alignment": 0
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-12-25",
+              "fontSize": 15,
+              "fontWeight": "regular",
+              "textColor": "#8E8E93",
+              "usePadding": false,
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "新增 iOS 18 支持，并修复 18.4 上的通知扫描与稳定性问题：\n\n- 适配 iOS 18.4 SpringBoard / BulletinBoard 通知架构变化，过滤规则、拦截与过滤日志可在 iOS 18.4 上正常工作\n- 「通知历史扫描」与「全局扫描」适配 iOS 18.4 新的异步通知拉取接口，可实时读取通知中心内容；旧版系统保持原有逻辑\n- 实时读取为空时自动回退本地已追踪的记录，避免 Clock 计时器等应用的通知在扫描时丢失\n- 修复 iOS 18.4 上访问通知数据可能触发系统队列断言、导致 SpringBoard 崩溃进入安全模式的问题\n- 修复已移除的通知发布方法仍被 hook 的问题，并修复内部通知队列缓存异常"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
               "text": "1.4.1",
               "fontSize": 17,
               "fontWeight": "bold",

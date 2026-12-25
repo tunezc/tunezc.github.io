@@ -864,6 +864,24 @@ Name: Notification Filter
 Icon: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/js.json
 
+Package: com.tune.notificationfilter
+Version: 1.4.2
+Architecture: iphoneos-arm
+Maintainer: Tune
+Installed-Size: 1248
+Depends: mobilesubstrate, preferenceloader
+Filename: rootful/NotificationFilter_1.4.2_rootful_arm.deb
+Size: 304836
+MD5sum: cee1ea69defe3f7fd61596379ab5a639
+SHA1: 765e3f7e176e171949813e0236fad121709dcb60
+SHA256: 758079bc48e6d9fe796ee95d2880c2edbb2f9ab61e4df9372deee9bc10adbec0
+Section: Tweaks
+Description: Powerful notification filtering for jailbroken iOS
+Author: Tune
+Name: Notification Filter
+Icon: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/js.json
+
 Package: com.tune.photozoomskip
 Version: 0.0.1
 Architecture: iphoneos-arm
@@ -2347,6 +2365,24 @@ Size: 299572
 MD5sum: 957b3eb80e32fb1a8ac7a33bd6e0b522
 SHA1: 00d961bf1bbd2dac52ec43e471a5f4b5e67b1553
 SHA256: 5c8ff95011fc357ab3282e644713e388a7917e46385c232082ab3f65a57f5d62
+Section: Tweaks
+Description: Powerful notification filtering for jailbroken iOS
+Author: Tune
+Name: Notification Filter
+Icon: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/js.json
+
+Package: com.tune.notificationfilter
+Version: 1.4.2
+Architecture: iphoneos-arm64
+Maintainer: Tune
+Installed-Size: 1248
+Depends: mobilesubstrate, preferenceloader
+Filename: rootless/NotificationFilter_1.4.2_rootless_arm64.deb
+Size: 303856
+MD5sum: 47b768882e4db0533892bb459b0aefff
+SHA1: 2f2a8912815f449c88238b6bc034351b2b56d53e
+SHA256: 74a4f38ff79a6a3ebbe796d52b298c14f187ff7ef8eae10b23051639232fac80
 Section: Tweaks
 Description: Powerful notification filtering for jailbroken iOS
 Author: Tune
@@ -4025,6 +4061,24 @@ Size: 296856
 MD5sum: 7763ef2937506b39918c4444666d7370
 SHA1: bf93b2de9752bf7d74abe286608bf7d0b3fb0f66
 SHA256: 6a7fab35417c2a2c1d34d613d3a29b94bd62171f6e6928d07eb2eead25e7128f
+Section: Tweaks
+Description: Powerful notification filtering for jailbroken iOS
+Author: Tune
+Name: Notification Filter
+Icon: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.notificationfilter/js.json
+
+Package: com.tune.notificationfilter
+Version: 1.4.2
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 1216
+Depends: mobilesubstrate, preferenceloader
+Filename: roothide/NotificationFilter_1.4.2_roothide_arm64e.deb
+Size: 299496
+MD5sum: e52bbd51d6242543448b3c5d3b154297
+SHA1: 756a9777b3e5f0a71d3397052bf468a7de2e8d45
+SHA256: 89b550a044175e60e92b34c41497fe23af2cdec37dacb84148c05aacd2f29570
 Section: Tweaks
 Description: Powerful notification filtering for jailbroken iOS
 Author: Tune
