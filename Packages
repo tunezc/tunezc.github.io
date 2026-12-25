@@ -871,10 +871,10 @@ Maintainer: Tune
 Installed-Size: 1248
 Depends: mobilesubstrate, preferenceloader
 Filename: rootful/NotificationFilter_1.4.2_rootful_arm.deb
-Size: 304328
-MD5sum: 60fa440d7f0532cf0228f528de3b8ebd
-SHA1: 4768a900a8acf093ff25e3e6fe319242f43bee14
-SHA256: 1f9992f16bb4dc6b7ad99d0f5e4f3f0c0c721bc36ef4ebe59f765f83331d672c
+Size: 304072
+MD5sum: bf5bc05dc07136a02d50c2b3e3adde22
+SHA1: 889cff8d5d235126c3bfb62851d8a5ee1909f434
+SHA256: 63ab6608c81aa173832350c02a1855ccfb96019a78dddc34969aa35f324243b9
 Section: Tweaks
 Description: Powerful notification filtering for jailbroken iOS
 Author: Tune
@@ -2379,10 +2379,10 @@ Maintainer: Tune
 Installed-Size: 1248
 Depends: mobilesubstrate, preferenceloader
 Filename: rootless/NotificationFilter_1.4.2_rootless_arm64.deb
-Size: 304052
-MD5sum: c9e2be58148c78dd4cb75af1590c85bb
-SHA1: a8494f2f118d14c67b8736b9f27ba33a22108076
-SHA256: b3875a99b52a74fe5650cadd67c6fe883c86c74985f6c6eb205e60f327850a13
+Size: 303836
+MD5sum: 1847f16d8764f2659b876f33e38ee226
+SHA1: 9d275021262d3558e71338135063172e4919d2de
+SHA256: 23c33fa60f7d24741e369e15c4398ec155d0e2a76e4e819a5a016ad52bc78895
 Section: Tweaks
 Description: Powerful notification filtering for jailbroken iOS
 Author: Tune
@@ -4072,13 +4072,13 @@ Package: com.tune.notificationfilter
 Version: 1.4.2
 Architecture: iphoneos-arm64e
 Maintainer: Tune
-Installed-Size: 1216
+Installed-Size: 672
 Depends: mobilesubstrate, preferenceloader
 Filename: roothide/NotificationFilter_1.4.2_roothide_arm64e.deb
-Size: 299508
-MD5sum: c75bc8a4948bce66dc3b22f68a423bb5
-SHA1: 8c764459585a2292a68a0979bf72e9e85c10e2a1
-SHA256: 2859d2b1536327f0c06dc37afdefd53797b39aa6188c052275944aef2580438a
+Size: 223628
+MD5sum: 955c56c310e804806031c0760da3c4f9
+SHA1: 8499a03afe974b801bbdef87c563507db8cc4923
+SHA256: 58a6f9161d2ef5a9eff5a8e8fb0df6cb248299c4add1f945d76d1743842c95a3
 Section: Tweaks
 Description: Powerful notification filtering for jailbroken iOS
 Author: Tune
