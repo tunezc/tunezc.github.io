@@ -576,23 +576,23 @@ Name: Linger Pro
 Icon: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/js.json
 
-Package: com.tune.loonpolicykeep
-Version: 0.1.0
+Package: com.tune.loonenhance
+Version: 0.2.0
 Architecture: iphoneos-arm
 Maintainer: Tune
-Installed-Size: 72
+Installed-Size: 76
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: rootful/LoonPolicyKeep_0.1.0_rootful_arm.deb
-Size: 4784
-MD5sum: 0ae9b54f39479070d8fd1c24b11edf82
-SHA1: 8885b2668b75ebcce80a09b85f4b6347b3c23b98
-SHA256: 48dc37dc3fe6140507acf882386d59d8e278dc77e231748c981066c35e3526fd
+Filename: rootful/LoonEnhance_0.2.0_rootful_arm.deb
+Size: 9746
+MD5sum: d5016eda7bfe6c9e3d36fc01e319343d
+SHA1: 3a519215db4a549272c019224adfca2dcb55646f
+SHA256: 7cb35dcc4844bb3806703c3b7037ec30590da426bb87ee154183d9476aad4859
 Section: Tweaks
-Description: Keep Loon policy groups expanded after foreground refresh.
+Description: Loon 策略页增强：保持策略组展开状态，展开分组标题吸顶并支持点击折叠，点击节点右侧延迟区域直接测速；适用于 Loon 3.5.5。
 Author: Tune
-Name: Loon Policy Keep
-Icon: https://tunezc.github.io/sileodepiction/com.tune.loonpolicykeep/icon.png
-SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.loonpolicykeep/js.json
+Name: Loon 增强
+Icon: https://tunezc.github.io/sileodepiction/com.tune.loonenhance/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.loonenhance/js.json
 
 Package: com.tune.notificationfilter
 Version: 1.1.0
@@ -2066,23 +2066,23 @@ Name: Linger Pro
 Icon: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/js.json
 
-Package: com.tune.loonpolicykeep
-Version: 0.1.0
+Package: com.tune.loonenhance
+Version: 0.2.0
 Architecture: iphoneos-arm64
 Maintainer: Tune
-Installed-Size: 72
+Installed-Size: 76
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: rootless/LoonPolicyKeep_0.1.0_rootless_arm64.deb
-Size: 4864
-MD5sum: e4e32d56dbdc428e37fda0ce77562c5d
-SHA1: 41a8f965b83fd4991e4ae7cbbe289ec52cfa6962
-SHA256: a6f6b89110761fe659ed1a0c91718f1366c630279b7a7d7ffc6ea8eb8c494c0f
+Filename: rootless/LoonEnhance_0.2.0_rootless_arm64.deb
+Size: 9824
+MD5sum: e80195294a8dc370c94412ea44f73989
+SHA1: 3e06a1d4079ad1e961186e58a08e06c735982ffe
+SHA256: e1b065f79b925b0bdd2e75934c956789964e0ad8f02d930c72430e9205971aef
 Section: Tweaks
-Description: Keep Loon policy groups expanded after foreground refresh.
+Description: Loon 策略页增强：保持策略组展开状态，展开分组标题吸顶并支持点击折叠，点击节点右侧延迟区域直接测速；适用于 Loon 3.5.5。
 Author: Tune
-Name: Loon Policy Keep
-Icon: https://tunezc.github.io/sileodepiction/com.tune.loonpolicykeep/icon.png
-SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.loonpolicykeep/js.json
+Name: Loon 增强
+Icon: https://tunezc.github.io/sileodepiction/com.tune.loonenhance/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.loonenhance/js.json
 
 Package: com.tune.notificationfilter
 Version: 1.1.0
@@ -3729,23 +3729,23 @@ Name: Linger Pro
 Icon: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.lingerpro/js.json
 
-Package: com.tune.loonpolicykeep
-Version: 0.1.0
+Package: com.tune.loonenhance
+Version: 0.2.0
 Architecture: iphoneos-arm64e
 Maintainer: Tune
-Installed-Size: 72
+Installed-Size: 76
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: roothide/LoonPolicyKeep_0.1.0_roothide_arm64e.deb
-Size: 4804
-MD5sum: 2292226ee0e72be573d1e2482dd2d2f5
-SHA1: 109a85b3ac8691f61829d1bb51fdda67c3305d14
-SHA256: 597caf2fbfc6ec4ed6440cda950c954fd6f0505aac4eda9d1ee07b17737bb3c8
+Filename: roothide/LoonEnhance_0.2.0_roothide_arm64e.deb
+Size: 9778
+MD5sum: 161c81036c8bd24cde2343db4d4bc78b
+SHA1: c67e4ebb8aac962a6e6049e8ea7070258765cefb
+SHA256: 7201727ce0361038adaa42459000455c09ed0ca6cb5d3cc9720a78ba4bb24624
 Section: Tweaks
-Description: Keep Loon policy groups expanded after foreground refresh.
+Description: Loon 策略页增强：保持策略组展开状态，展开分组标题吸顶并支持点击折叠，点击节点右侧延迟区域直接测速；适用于 Loon 3.5.5。
 Author: Tune
-Name: Loon Policy Keep
-Icon: https://tunezc.github.io/sileodepiction/com.tune.loonpolicykeep/icon.png
-SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.loonpolicykeep/js.json
+Name: Loon 增强
+Icon: https://tunezc.github.io/sileodepiction/com.tune.loonenhance/icon.png
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.loonenhance/js.json
 
 Package: com.tune.nbcrack
 Version: 1.0.0
