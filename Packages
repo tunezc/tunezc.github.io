@@ -4481,6 +4481,23 @@ Name: Watusi 3 Simplified Chinese Language Pack
 Icon: https://tunezc.github.io/sileodepiction/com.tune.watusi3.zh-hans/icon.png
 SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.watusi3.zh-hans/js.json
 
+Package: com.tune.wechatcallmute
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Tune
+Installed-Size: 72
+Depends: mobilesubstrate
+Filename: roothide/WeChatCallMute_1.0.0_roothide_arm64e.deb
+Size: 3008
+MD5sum: a0463360de0e6eecbbed7c2bb793bf23
+SHA1: 301ab7dc3e318f884d9fce9e2415217a3a0b7c5b
+SHA256: c642c259551e2e56e97fc7fcfa4bd2cd3e9c7f8e9406d1e4f6fba7225c55702a
+Section: Tweaks
+Description: 微信语音/视频通话时静音对方铃声；无设置界面，安装即生效。
+Author: Tune
+Name: 微信通话静音
+SileoDepiction: https://tunezc.github.io/sileodepiction/com.tune.wechatcallmute/js.json
+
 Package: com.tune.zhixing-nosplash
 Version: 1.0.3
 Architecture: iphoneos-arm64e
